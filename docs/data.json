@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T01:16:41+05:30",
-  "generated_at_utc": "2026-12-01T19:46:41+00:00",
+  "generated_at": "2026-12-02T04:28:36+05:30",
+  "generated_at_utc": "2026-12-01T22:58:36+00:00",
   "failures": [
     {
       "source": "ipo_calendar",
@@ -26,7 +26,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-02T01:15:55+05:30",
+      "fetched_at": "2026-12-02T04:28:01+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -68,7 +68,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-02T01:15:57+05:30",
+      "fetched_at": "2026-12-02T04:28:02+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -103,7 +103,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-02T01:15:58+05:30",
+      "fetched_at": "2026-12-02T04:28:03+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -168,7 +168,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-02T01:15:59+05:30",
+      "fetched_at": "2026-12-02T04:28:03+05:30",
       "stale": false
     },
     "india_yields": {
@@ -187,7 +187,7 @@
       "spread_10y_2y": 0.49,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-02T01:16:01+05:30",
+      "fetched_at": "2026-12-02T04:28:06+05:30",
       "stale": false
     },
     "us_rates": {
@@ -205,20 +205,20 @@
           "date": "2026-11-30"
         },
         "us_2y": {
-          "value": 4.69,
-          "date": "2026-11-27"
+          "value": 4.74,
+          "date": "2026-11-30"
         },
         "us_5y": {
-          "value": 4.74,
-          "date": "2026-11-27"
+          "value": 4.76,
+          "date": "2026-11-30"
         },
         "us_10y": {
-          "value": 4.94,
-          "date": "2026-11-27"
+          "value": 4.93,
+          "date": "2026-11-30"
         },
         "us_30y": {
-          "value": 5.33,
-          "date": "2026-11-27"
+          "value": 5.31,
+          "date": "2026-11-30"
         },
         "us_10y_2y_spread": {
           "value": 0.19,
@@ -228,7 +228,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-02T01:16:04+05:30",
+      "fetched_at": "2026-12-02T04:28:07+05:30",
       "stale": false
     },
     "world_yields": {
@@ -301,7 +301,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-02T01:16:18+05:30",
+      "fetched_at": "2026-12-02T04:28:21+05:30",
       "stale": false,
       "series_points": {
         "y5_jp": 1500,
@@ -320,36 +320,32 @@
       "usd_inr": 92.49,
       "as_of": "2026-12-01",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 104.719,
+      "dxy": 104.726,
       "dxy_as_of": "2026-12-01",
-      "dxy_at": "2026-12-01 14:36:00-05:00",
-      "fetched_at": "2026-12-02T01:16:19+05:30",
+      "dxy_at": "2026-12-01 17:48:00-05:00",
+      "fetched_at": "2026-12-02T04:28:22+05:30",
       "stale": false
     },
     "nse_ipo": {
-      "listing_today": [],
-      "awaiting": [
+      "listing_today": [
         {
           "company": "Shree Siddhivinayak Greentech Industries Limited",
           "symbol": "SHREESIDHI",
           "tv": "NSE:SHREESIDHI",
           "series": "SME",
           "price_range": "Rs.130 to Rs.142",
-          "issue_price": "-",
-          "listing_date": "-",
+          "issue_price": "142",
+          "listing_date": "02-DEC-2026",
           "ipo_closed": "27-NOV-2026",
-          "days_since_close": 5,
-          "expected_listing": "2026-12-02",
-          "expected_listing_dmy": "02-Dec-2026",
-          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
-          "lists_today_expected": true,
+          "traded_today": false,
           "listing_label": "Lists Today",
-          "days_to_listing": 0,
           "confirmed_listing": "2026-12-02",
           "confirmed_listing_dmy": "02-Dec-2026",
           "confirmed_by": "NSE circular December 01, 2026",
           "circular_url": "https://nsearchives.nseindia.in/content/circulars/CML77703.zip"
-        },
+        }
+      ],
+      "awaiting": [
         {
           "company": "Airpro Technology India Limited",
           "symbol": "AIRPRO",
@@ -474,8 +470,8 @@
           "symbol": "SHREESIDHI",
           "tv": "NSE:SHREESIDHI",
           "price_range": "Rs.130 to Rs.142",
-          "issue_price": "-",
-          "listing_date": "-"
+          "issue_price": "142",
+          "listing_date": "02-DEC-2026"
         },
         {
           "company": "Mahanadi Coalfields Limited",
@@ -785,7 +781,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-02",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-02T01:16:22+05:30",
+      "fetched_at": "2026-12-02T04:28:24+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -802,16 +798,16 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Shree Siddhivinayak Greentech Industries Limited",
-          "match": "shreesiddhivinayakgreentechindustries",
           "board": "SME",
-          "circular_date": "December 01, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77703.zip",
-          "subject": "Listing of Equity Shares of Shree Siddhivinayak Greentech Industries Limited (SME IPO)",
+          "circular_date": "December 01, 2026",
+          "company": "Shree Siddhivinayak Greentech Industries Limited",
           "confirmed_listing": "2026-12-02",
-          "symbol": "SHREESIDHI",
           "confirmed_listing_dmy": "02-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "shreesiddhivinayakgreentechindustries",
+          "subject": "Listing of Equity Shares of Shree Siddhivinayak Greentech Industries Limited (SME IPO)",
+          "symbol": "SHREESIDHI"
         },
         {
           "board": "mainboard",
@@ -1272,23 +1268,27 @@
       "confirmed": 48,
       "checked": 72,
       "remembered": 120,
-      "as_of": "2026-12-02T01:16:25+05:30",
+      "as_of": "2026-12-02T04:28:24+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-02T01:16:25+05:30",
+      "fetched_at": "2026-12-02T04:28:24+05:30",
       "stale": false
     },
     "ipo_listing_live": {
       "date": "2026-12-02",
-      "listed_today": [],
+      "listed_today": [
+        "SHREESIDHI"
+      ],
       "live": [],
-      "no_quote_yet": [],
+      "no_quote_yet": [
+        "SHREESIDHI"
+      ],
       "excluded_migrations": [
         "INFINIUM"
       ],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-02T01:16:25+05:30",
+      "fetched_at": "2026-12-02T04:28:25+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1416,10 +1416,10 @@
       ],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-02T01:16:26+05:30",
+      "as_of": "2026-12-02T04:28:26+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-02T01:16:26+05:30",
+      "fetched_at": "2026-12-02T04:28:26+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2412,7 +2412,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-02T01:16:39+05:30",
+      "fetched_at": "2026-12-02T04:28:34+05:30",
       "stale": false
     },
     "earnings": {
@@ -2586,7 +2586,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-02T01:16:41+05:30",
+      "fetched_at": "2026-12-02T04:28:36+05:30",
       "stale": false
     }
   }

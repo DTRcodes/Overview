@@ -1,10 +1,14 @@
 {
-  "generated_at": "2026-12-03T06:24:33+05:30",
-  "generated_at_utc": "2026-12-03T00:54:33+00:00",
+  "generated_at": "2026-12-03T09:39:06+05:30",
+  "generated_at_utc": "2026-12-03T04:09:06+00:00",
   "failures": [
     {
+      "source": "ipo_gmp",
+      "error": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
+    },
+    {
       "source": "ipo_calendar",
-      "error": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
+      "error": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
     }
   ],
   "sections": {
@@ -26,7 +30,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-03T06:23:52+05:30",
+      "fetched_at": "2026-12-03T09:37:31+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -68,7 +72,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-03T06:23:54+05:30",
+      "fetched_at": "2026-12-03T09:37:32+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -103,7 +107,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-03T06:23:56+05:30",
+      "fetched_at": "2026-12-03T09:37:33+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -168,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-03T06:23:56+05:30",
+      "fetched_at": "2026-12-03T09:37:34+05:30",
       "stale": false
     },
     "india_yields": {
@@ -187,7 +191,7 @@
       "spread_10y_2y": 0.44,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-03T06:23:58+05:30",
+      "fetched_at": "2026-12-03T09:37:36+05:30",
       "stale": false
     },
     "us_rates": {
@@ -228,7 +232,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T06:24:02+05:30",
+      "fetched_at": "2026-12-03T09:37:38+05:30",
       "stale": false
     },
     "world_yields": {
@@ -301,7 +305,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T06:24:16+05:30",
+      "fetched_at": "2026-12-03T09:37:51+05:30",
       "stale": false,
       "series_points": {
         "y5_jp": 1500,
@@ -317,13 +321,13 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 92.5252,
-      "as_of": "2026-12-02",
+      "usd_inr": 93.06,
+      "as_of": "2026-12-03",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 104.842,
+      "dxy": 105.032,
       "dxy_as_of": "2026-12-02",
-      "dxy_at": "2026-12-02 18:04:00-05:00",
-      "fetched_at": "2026-12-03T06:24:17+05:30",
+      "dxy_at": "2026-12-02 22:57:00-05:00",
+      "fetched_at": "2026-12-03T09:37:53+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -802,7 +806,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-03",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-03T06:24:19+05:30",
+      "fetched_at": "2026-12-03T09:37:55+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -819,16 +823,16 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Foodlink F&B Holdings (India) Limited",
-          "match": "foodlinkfbholdings",
           "board": "mainboard",
-          "circular_date": "December 02, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77718.zip",
-          "subject": "Listing of Equity Shares of Foodlink F&B Holdings (India) Limited (IPO)",
+          "circular_date": "December 02, 2026",
+          "company": "Foodlink F&B Holdings (India) Limited",
           "confirmed_listing": "2026-12-03",
-          "symbol": "FOODLINK",
           "confirmed_listing_dmy": "03-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "foodlinkfbholdings",
+          "subject": "Listing of Equity Shares of Foodlink F&B Holdings (India) Limited (IPO)",
+          "symbol": "FOODLINK"
         },
         {
           "board": "SME",
@@ -1289,10 +1293,10 @@
       "confirmed": 49,
       "checked": 73,
       "remembered": 122,
-      "as_of": "2026-12-03T06:24:21+05:30",
+      "as_of": "2026-12-03T09:37:55+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-03T06:24:21+05:30",
+      "fetched_at": "2026-12-03T09:37:55+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1303,7 +1307,7 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-03T06:24:21+05:30",
+      "fetched_at": "2026-12-03T09:37:55+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1435,7 +1439,8 @@
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
       "fetched_at": "2026-12-03T06:24:23+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
     },
     "ipo_calendar": {
       "issues": [
@@ -1604,7 +1609,7 @@
       "source": "ipowatch.in",
       "fetched_at": "2026-11-06T15:12:30+05:30",
       "stale": true,
-      "stale_reason": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
+      "stale_reason": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
     },
     "ipo_gains": {
       "listings": [
@@ -1621,7 +1626,8 @@
           "open": 141.0,
           "close": 133.95,
           "gain_open_pct": -0.7,
-          "gain_close_pct": -5.67
+          "gain_close_pct": -5.67,
+          "price_source": "bhavcopy"
         },
         {
           "high": 254.5,
@@ -2249,8 +2255,8 @@
         }
       ],
       "resolved_total": 1015,
-      "added_this_run": 1,
-      "bhavcopy_calls": 1,
+      "added_this_run": 0,
+      "bhavcopy_calls": 0,
       "corrections": [],
       "verified_against_bhavcopy": 40,
       "awaiting_bhavcopy": [],
@@ -2426,7 +2432,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-03T06:24:32+05:30",
+      "fetched_at": "2026-12-03T09:39:04+05:30",
       "stale": false
     },
     "earnings": {
@@ -2525,32 +2531,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 476042154000.0,
-              "net_income": 75593088400.0,
+              "revenue": 478652212500.0,
+              "net_income": 76007552500.0,
               "age_days": 64
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 470213066400.0,
-              "net_income": 75778138800.0,
+              "revenue": 472791165000.0,
+              "net_income": 76193617500.0,
               "age_days": 156
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 466327008000.0,
-              "net_income": 85030658800.0,
+              "revenue": 468883800000.0,
+              "net_income": 85496867500.0,
               "age_days": 247
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 471785994800.0,
-              "net_income": 69116324400.0,
+              "revenue": 474372717500.0,
+              "net_income": 69495277500.0,
               "age_days": 337
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.5252,
+          "fx_used": 93.0325,
           "latest_quarter": "2026-09-30",
           "age_days": 64,
           "stale": false
@@ -2591,7 +2597,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 92.5252,
+      "usd_inr": 93.0325,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2600,7 +2606,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-03T06:24:33+05:30",
+      "fetched_at": "2026-12-03T09:39:06+05:30",
       "stale": false
     }
   }

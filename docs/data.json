@@ -1,14 +1,26 @@
 {
-  "generated_at": "2026-12-03T09:39:06+05:30",
-  "generated_at_utc": "2026-12-03T04:09:06+00:00",
+  "generated_at": "2026-12-03T21:28:05+05:30",
+  "generated_at_utc": "2026-12-03T15:58:05+00:00",
   "failures": [
     {
-      "source": "ipo_gmp",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
+      "source": "nse_ipo",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/all-upcoming-issues?category=ipo"
+    },
+    {
+      "source": "ipo_circulars",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/circulars"
+    },
+    {
+      "source": "ipo_listing_live",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/public-past-issues"
     },
     {
       "source": "ipo_calendar",
-      "error": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
+      "error": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
+    },
+    {
+      "source": "ipo_gains",
+      "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/public-past-issues"
     }
   ],
   "sections": {
@@ -23,42 +35,42 @@
         "slr": 18.0
       },
       "fx_reference": {
-        "USD": 92.9318,
-        "GBP": 120.9579,
-        "EUR": 100.9348,
-        "JPY_100": 57.78
+        "USD": 92.8649,
+        "GBP": 120.3891,
+        "EUR": 100.4727,
+        "JPY_100": 57.7
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-03T09:37:31+05:30",
+      "fetched_at": "2026-12-03T21:27:36+05:30",
       "stale": false
     },
     "nse_fii_dii": {
       "flows": {
         "fii": {
-          "buy": 18495.009765625,
-          "sell": 17206.609375,
-          "net": 1288.400390625,
-          "view": "BULLISH"
+          "buy": 12994.8095703125,
+          "sell": 14090.8896484375,
+          "net": -1096.080078125,
+          "view": "BEARISH"
         },
         "dii": {
-          "buy": 17077.2890625,
-          "sell": 14809.259765625,
-          "net": 2268.029296875,
+          "buy": 16532.23046875,
+          "sell": 16514.19921875,
+          "net": 18.03125,
           "view": "BULLISH"
         }
       },
       "fno": {
-        "fii_call_oi_chg": -87807.0,
-        "fii_put_oi_chg": 17921.0,
-        "fii_fut_amt": -894.2500610351562,
-        "fii_fut_oi_chg": -5087.0,
-        "fii_fut_oi": -90204.0,
+        "fii_call_oi_chg": -1257.0,
+        "fii_put_oi_chg": 2552.0,
+        "fii_fut_amt": -759.300048828125,
+        "fii_fut_oi_chg": -4310.0,
+        "fii_fut_oi": -94514.0,
         "fut_view": "BEARISH",
         "call_view": "BEARISH",
         "put_view": "BEARISH"
       },
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "window_days": 22,
       "months_advertised": [
         "2026-June",
@@ -72,141 +84,142 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-03T09:37:32+05:30",
+      "nse_topup_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact",
+      "fetched_at": "2026-12-03T21:27:37+05:30",
       "stale": false,
       "series_days": 22
     },
     "fii_derivatives": {
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "participants": {
         "client": {
-          "index_fut_long": 164262.0,
-          "index_fut_short": 75469.0,
-          "index_fut_net": 88793.0,
-          "stock_fut_net": 2880591.0
+          "index_fut_long": 161960.0,
+          "index_fut_short": 76176.0,
+          "index_fut_net": 85784.0,
+          "stock_fut_net": 2888891.0
         },
         "dii": {
-          "index_fut_long": 51514.0,
-          "index_fut_short": 35154.0,
-          "index_fut_net": 16360.0,
-          "stock_fut_net": -4052893.0
+          "index_fut_long": 51559.0,
+          "index_fut_short": 33325.0,
+          "index_fut_net": 18234.0,
+          "stock_fut_net": -4097236.0
         },
         "fii": {
-          "index_fut_long": 37946.0,
-          "index_fut_short": 128150.0,
-          "index_fut_net": -90204.0,
-          "stock_fut_net": 887395.0
+          "index_fut_long": 37638.0,
+          "index_fut_short": 132152.0,
+          "index_fut_net": -94514.0,
+          "stock_fut_net": 914339.0
         },
         "pro": {
-          "index_fut_long": 22987.0,
-          "index_fut_short": 37936.0,
-          "index_fut_net": -14949.0,
-          "stock_fut_net": 284907.0
+          "index_fut_long": 27408.0,
+          "index_fut_short": 36912.0,
+          "index_fut_net": -9504.0,
+          "stock_fut_net": 294006.0
         }
       },
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-03T09:37:33+05:30",
+      "fetched_at": "2026-12-03T21:27:37+05:30",
       "stale": false
     },
     "nse_valuation": {
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "indices": {
         "Nifty 50": {
-          "close": 25670.0,
-          "change_pct": -0.86,
-          "pe": 20.91,
+          "close": 25648.5,
+          "change_pct": -0.08,
+          "pe": 20.89,
           "pb": 3.15,
           "div_yield": 1.33
         },
         "Nifty Next 50": {
-          "close": 73433.0,
-          "change_pct": -0.5,
-          "pe": 17.8,
+          "close": 73410.85,
+          "change_pct": -0.03,
+          "pe": 17.79,
           "pb": 3.53,
           "div_yield": 1.34
         },
         "Nifty 500": {
-          "close": 24054.3,
-          "change_pct": -0.8,
+          "close": 24049.25,
+          "change_pct": -0.02,
           "pe": 22.47,
           "pb": 3.37,
           "div_yield": 1.18
         },
         "Nifty Auto": {
-          "close": 28199.4,
-          "change_pct": 0.08,
-          "pe": 30.79,
-          "pb": 4.41,
+          "close": 28128.9,
+          "change_pct": -0.25,
+          "pe": 30.71,
+          "pb": 4.39,
           "div_yield": 1.04
         },
         "Nifty Bank": {
-          "close": 63785.55,
-          "change_pct": -0.6,
-          "pe": 14.1,
-          "pb": 1.92,
-          "div_yield": 0.98
+          "close": 63275.7,
+          "change_pct": -0.8,
+          "pe": 13.99,
+          "pb": 1.91,
+          "div_yield": 0.99
         },
         "Nifty IT": {
-          "close": 32547.25,
-          "change_pct": -2.24,
-          "pe": 19.86,
-          "pb": 5.68,
-          "div_yield": 3.53
+          "close": 32296.95,
+          "change_pct": -0.77,
+          "pe": 19.71,
+          "pb": 5.64,
+          "div_yield": 3.55
         },
         "Nifty Smallcap 250": {
-          "close": 18015.3,
-          "change_pct": -0.46,
-          "pe": 32.59,
-          "pb": 3.48,
+          "close": 18051.1,
+          "change_pct": 0.2,
+          "pe": 32.65,
+          "pb": 3.49,
           "div_yield": 0.74
         },
         "Nifty Midcap 150": {
-          "close": 22715.55,
-          "change_pct": -1.0,
-          "pe": 28.2,
-          "pb": 3.98,
+          "close": 22725.3,
+          "change_pct": 0.04,
+          "pe": 28.21,
+          "pb": 3.99,
           "div_yield": 0.92
         }
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-03T09:37:34+05:30",
+      "fetched_at": "2026-12-03T21:27:38+05:30",
       "stale": false
     },
     "india_yields": {
       "yields": {
-        "1Y": 6.72,
-        "2Y": 6.91,
-        "3Y": 7.04,
-        "5Y": 7.24,
-        "7Y": 7.29,
-        "10Y": 7.35,
-        "30Y": 7.81
+        "1Y": 6.69,
+        "2Y": 6.88,
+        "3Y": 7.01,
+        "5Y": 7.21,
+        "7Y": 7.27,
+        "10Y": 7.33,
+        "30Y": 7.79
       },
       "unit": "percent",
       "via": "FBIL par yield (semi-annual)",
-      "as_of": "2026-12-02",
-      "spread_10y_2y": 0.44,
+      "as_of": "2026-12-03",
+      "spread_10y_2y": 0.45,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-03T09:37:36+05:30",
+      "fetched_at": "2026-12-03T21:27:39+05:30",
       "stale": false
     },
     "us_rates": {
       "rates": {
         "fed_target_upper": {
           "value": 4.0,
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         "fed_target_lower": {
           "value": 3.75,
-          "date": "2026-12-02"
+          "date": "2026-12-03"
         },
         "fed_effective": {
           "value": 3.89,
-          "date": "2026-12-01"
+          "date": "2026-12-02"
         },
         "us_2y": {
           "value": 4.84,
@@ -232,7 +245,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T09:37:38+05:30",
+      "fetched_at": "2026-12-03T21:27:41+05:30",
       "stale": false
     },
     "world_yields": {
@@ -243,20 +256,20 @@
             "date": "2026-12-02"
           },
           "UK": {
-            "value": 4.8535,
-            "date": "2026-11-30"
+            "value": 4.9129,
+            "date": "2026-12-01"
           },
           "Germany": {
-            "value": 3.16,
-            "date": "2026-12-02"
+            "value": 3.1,
+            "date": "2026-12-03"
           },
           "China": {
-            "value": 1.3062,
-            "date": "2026-12-02"
+            "value": 1.3093,
+            "date": "2026-12-03"
           },
           "India": {
-            "value": 7.24,
-            "date": "2026-12-02"
+            "value": 7.21,
+            "date": "2026-12-03"
           }
         },
         "10": {
@@ -265,20 +278,20 @@
             "date": "2026-12-02"
           },
           "UK": {
-            "value": 5.1491,
-            "date": "2026-11-30"
+            "value": 5.2348,
+            "date": "2026-12-01"
           },
           "Germany": {
-            "value": 3.41,
-            "date": "2026-12-02"
+            "value": 3.35,
+            "date": "2026-12-03"
           },
           "China": {
-            "value": 1.5509,
-            "date": "2026-12-02"
+            "value": 1.5578,
+            "date": "2026-12-03"
           },
           "India": {
-            "value": 7.35,
-            "date": "2026-12-02"
+            "value": 7.33,
+            "date": "2026-12-03"
           }
         }
       },
@@ -305,7 +318,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T09:37:51+05:30",
+      "fetched_at": "2026-12-03T21:27:53+05:30",
       "stale": false,
       "series_points": {
         "y5_jp": 1500,
@@ -314,20 +327,20 @@
         "y10_uk": 1500,
         "y5_de": 1500,
         "y10_de": 1500,
-        "y5_cn": 320,
-        "y10_cn": 320,
-        "y5_in": 317,
-        "y10_in": 317
+        "y5_cn": 321,
+        "y10_cn": 321,
+        "y5_in": 318,
+        "y10_in": 318
       }
     },
     "fx_spot": {
-      "usd_inr": 93.06,
+      "usd_inr": 92.874,
       "as_of": "2026-12-03",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 105.032,
-      "dxy_as_of": "2026-12-02",
-      "dxy_at": "2026-12-02 22:57:00-05:00",
-      "fetched_at": "2026-12-03T09:37:53+05:30",
+      "dxy": 104.988,
+      "dxy_as_of": "2026-12-03",
+      "dxy_at": "2026-12-03 10:47:00-05:00",
+      "fetched_at": "2026-12-03T21:27:54+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -370,9 +383,9 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 15.0,
-          "gmp_est_listing": 3.17,
-          "gmp_est_gain_pct": 3.33,
+          "gmp": 24.0,
+          "gmp_est_listing": 5.07,
+          "gmp_est_gain_pct": 5.33,
           "gmp_direction": "premium"
         },
         {
@@ -389,9 +402,9 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 29.0,
-          "gmp_est_listing": 4.52,
-          "gmp_est_gain_pct": 4.75,
+          "gmp": 44.0,
+          "gmp_est_listing": 6.85,
+          "gmp_est_gain_pct": 7.2,
           "gmp_direction": "premium"
         },
         {
@@ -408,10 +421,10 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 0.0,
-          "gmp_est_listing": 0.0,
-          "gmp_est_gain_pct": 0.0,
-          "gmp_direction": "flat"
+          "gmp": 2.0,
+          "gmp_est_listing": 1.14,
+          "gmp_est_gain_pct": 1.2,
+          "gmp_direction": "premium"
         }
       ],
       "current": [
@@ -429,9 +442,9 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 15.0,
-          "gmp_est_listing": 3.17,
-          "gmp_est_gain_pct": 3.33,
+          "gmp": 24.0,
+          "gmp_est_listing": 5.07,
+          "gmp_est_gain_pct": 5.33,
           "gmp_direction": "premium"
         },
         {
@@ -448,9 +461,9 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 29.0,
-          "gmp_est_listing": 4.52,
-          "gmp_est_gain_pct": 4.75,
+          "gmp": 44.0,
+          "gmp_est_listing": 6.85,
+          "gmp_est_gain_pct": 7.2,
           "gmp_direction": "premium"
         },
         {
@@ -467,10 +480,10 @@
           "expected_listing_dmy": "11-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
           "listing_label": "Opens tomorrow",
-          "gmp": 0.0,
-          "gmp_est_listing": 0.0,
-          "gmp_est_gain_pct": 0.0,
-          "gmp_direction": "flat"
+          "gmp": 2.0,
+          "gmp_est_listing": 1.14,
+          "gmp_est_gain_pct": 1.2,
+          "gmp_direction": "premium"
         }
       ],
       "recent_past": [
@@ -807,7 +820,7 @@
       "as_of": "2026-12-03",
       "source": "nseindia.com/api",
       "fetched_at": "2026-12-03T09:37:55+05:30",
-      "stale": false,
+      "stale": true,
       "calendar_added": 0,
       "horizon": {
         "min_days": 20,
@@ -818,7 +831,8 @@
         "forthcoming": 3
       },
       "circular_confirmed": 0,
-      "gmp_matched": 4
+      "gmp_matched": 4,
+      "stale_reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/all-upcoming-issues?category=ipo"
     },
     "ipo_circulars": {
       "circulars": [
@@ -1297,7 +1311,8 @@
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
       "fetched_at": "2026-12-03T09:37:55+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/circulars"
     },
     "ipo_listing_live": {
       "date": "2026-12-03",
@@ -1308,7 +1323,8 @@
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
       "fetched_at": "2026-12-03T09:37:55+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/public-past-issues"
     },
     "ipo_gmp": {
       "current": [
@@ -1327,10 +1343,10 @@
         {
           "company": "A J Packaging",
           "board": "mainboard",
-          "gmp": 21.0,
+          "gmp": 14.0,
           "price_band_upper": 175.0,
-          "est_listing": 11.67,
-          "est_gain_pct": 12.0,
+          "est_listing": 7.78,
+          "est_gain_pct": 8.0,
           "direction": "premium",
           "window": "1 Dec - 3 Dec",
           "status": "NSE Emerge",
@@ -1339,10 +1355,10 @@
         {
           "company": "Matangi Rubber",
           "board": "mainboard",
-          "gmp": 35.0,
+          "gmp": 40.0,
           "price_band_upper": 163.0,
-          "est_listing": 20.35,
-          "est_gain_pct": 21.47,
+          "est_listing": 23.26,
+          "est_gain_pct": 24.54,
           "direction": "premium",
           "window": "1 Dec - 3 Dec",
           "status": "Mainboard",
@@ -1387,10 +1403,10 @@
         {
           "company": "Encube Ethicals",
           "board": "mainboard",
-          "gmp": 167.0,
+          "gmp": 189.0,
           "price_band_upper": 625.0,
-          "est_listing": 25.42,
-          "est_gain_pct": 26.72,
+          "est_listing": 28.77,
+          "est_gain_pct": 30.24,
           "direction": "premium",
           "window": "3 Dec - 7 Dec",
           "status": "Mainboard",
@@ -1399,10 +1415,10 @@
         {
           "company": "Integris Medtech",
           "board": "mainboard",
-          "gmp": 15.0,
+          "gmp": 24.0,
           "price_band_upper": 450.0,
-          "est_listing": 3.17,
-          "est_gain_pct": 3.33,
+          "est_listing": 5.07,
+          "est_gain_pct": 5.33,
           "direction": "premium",
           "window": "4 Dec - 8 Dec",
           "status": "Mainboard",
@@ -1411,11 +1427,11 @@
         {
           "company": "Travelstack Tech",
           "board": "mainboard",
-          "gmp": 0.0,
+          "gmp": 2.0,
           "price_band_upper": 166.0,
-          "est_listing": 0.0,
-          "est_gain_pct": 0.0,
-          "direction": "flat",
+          "est_listing": 1.14,
+          "est_gain_pct": 1.2,
+          "direction": "premium",
           "window": "4 Dec - 8 Dec",
           "status": "Mainboard",
           "match": "travelstacktech"
@@ -1423,10 +1439,10 @@
         {
           "company": "Tmc Transformers",
           "board": "mainboard",
-          "gmp": 29.0,
+          "gmp": 44.0,
           "price_band_upper": 611.0,
-          "est_listing": 4.52,
-          "est_gain_pct": 4.75,
+          "est_listing": 6.85,
+          "est_gain_pct": 7.2,
           "direction": "premium",
           "window": "4 Dec - 8 Dec",
           "status": "Mainboard",
@@ -1435,12 +1451,11 @@
       ],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-03T06:24:23+05:30",
+      "as_of": "2026-12-03T21:27:55+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-03T06:24:23+05:30",
-      "stale": true,
-      "stale_reason": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
+      "fetched_at": "2026-12-03T21:27:55+05:30",
+      "stale": false
     },
     "ipo_calendar": {
       "issues": [
@@ -1609,7 +1624,7 @@
       "source": "ipowatch.in",
       "fetched_at": "2026-11-06T15:12:30+05:30",
       "stale": true,
-      "stale_reason": "ReadTimeout: HTTPSConnectionPool(host='ipowatch.in', port=443): Read timed out. (read timeout=30)"
+      "stale_reason": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
     },
     "ipo_gains": {
       "listings": [
@@ -2433,7 +2448,8 @@
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
       "fetched_at": "2026-12-03T09:39:04+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/public-past-issues"
     },
     "earnings": {
       "companies": {
@@ -2531,32 +2547,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 478652212500.0,
-              "net_income": 76007552500.0,
+              "revenue": 477836730000.0,
+              "net_income": 75878058000.0,
               "age_days": 64
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 472791165000.0,
-              "net_income": 76193617500.0,
+              "revenue": 471985668000.0,
+              "net_income": 76063806000.0,
               "age_days": 156
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 468883800000.0,
-              "net_income": 85496867500.0,
+              "revenue": 468084960000.0,
+              "net_income": 85351206000.0,
               "age_days": 247
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 474372717500.0,
-              "net_income": 69495277500.0,
+              "revenue": 473564526000.0,
+              "net_income": 69376878000.0,
               "age_days": 337
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 93.0325,
+          "fx_used": 92.874,
           "latest_quarter": "2026-09-30",
           "age_days": 64,
           "stale": false
@@ -2597,7 +2613,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 93.0325,
+      "usd_inr": 92.874,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2606,7 +2622,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-03T09:39:06+05:30",
+      "fetched_at": "2026-12-03T21:28:05+05:30",
       "stale": false
     }
   }

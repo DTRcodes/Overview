@@ -1,16 +1,16 @@
 {
  "schema": 1,
- "generated": "2026-12-02T13:45:20+05:30",
- "lastUpdate": "2026-12-02 13:44:43",
+ "generated": "2026-12-03T07:20:55+05:30",
+ "lastUpdate": "2026-12-02 15:40:31",
  "tradeDate": "2026-12-02",
  "market": {
   "status": "Open",
-  "tradeDate": "02-Dec-2026 13:43",
-  "message": "Normal Market is Open"
+  "tradeDate": "02-Dec-2026 15:30",
+  "message": "Normal Market has Closed"
  },
  "index": {
   "symbol": "NIFTY 50",
-  "last": 25602.6,
+  "last": 25670,
   "open": 25800.7,
   "prevClose": 25893.25,
   "high": 25813.85,
@@ -33,11 +33,11 @@
  "rebalance": {},
  "weights": {
   "method": "Live free-float market cap from NSE (ffmc). weight_i = ffmc_i / sum(ffmc).",
-  "totalFfmcCr": 11807696.61
+  "totalFfmcCr": 11841625.47
  },
  "constituents": {
   "source": "niftyindices.com/IndexConstituent/ind_nifty50list.csv",
-  "fetched": "2026-12-02 13:45",
+  "fetched": "2026-12-03 07:20",
   "count": 50,
   "changes": []
  },
@@ -57,15 +57,32 @@
  ],
  "stocks": [
   {
+   "sym": "RELIANCE",
+   "name": "Reliance Industries Ltd.",
+   "sector": "Oil Gas & Consumable Fuels",
+   "last": 1349.1,
+   "open": 1362.1,
+   "prevClose": 1369.1,
+   "high": 1368,
+   "low": 1340,
+   "ffmc": 8996012571998.69,
+   "pwc": 1382.6,
+   "pmc": 1383.4,
+   "official": {
+    "monthEndPdf": 7.65,
+    "mcwb": 7.3
+   }
+  },
+  {
    "sym": "ICICIBANK",
    "name": "ICICI Bank Ltd.",
    "sector": "Financial Services",
-   "last": 1645.1,
+   "last": 1650,
    "open": 1642,
    "prevClose": 1646,
-   "high": 1649.9,
+   "high": 1650,
    "low": 1633.1,
-   "ffmc": 11767876186123.47,
+   "ffmc": 11807459701649.06,
    "pwc": 1593.4,
    "pmc": 1685.1,
    "official": {
@@ -77,12 +94,12 @@
    "sym": "HDFCBANK",
    "name": "HDFC Bank Ltd.",
    "sector": "Financial Services",
-   "last": 852.2,
+   "last": 858.15,
    "open": 862,
    "prevClose": 868.05,
    "high": 862,
    "low": 850.1,
-   "ffmc": 13038926821184.22,
+   "ffmc": 13133291550567.87,
    "pwc": 857.25,
    "pmc": 874.3,
    "official": {
@@ -91,32 +108,15 @@
    }
   },
   {
-   "sym": "RELIANCE",
-   "name": "Reliance Industries Ltd.",
-   "sector": "Oil Gas & Consumable Fuels",
-   "last": 1344.7,
-   "open": 1362.1,
-   "prevClose": 1369.1,
-   "high": 1368,
-   "low": 1341,
-   "ffmc": 8964005411413.41,
-   "pwc": 1382.6,
-   "pmc": 1383.4,
-   "official": {
-    "monthEndPdf": 7.65,
-    "mcwb": 7.3
-   }
-  },
-  {
    "sym": "BHARTIARTL",
    "name": "Bharti Airtel Ltd.",
    "sector": "Telecommunication",
-   "last": 2056.1,
+   "last": 2050,
    "open": 2098,
    "prevClose": 2097.4,
    "high": 2098.4,
-   "low": 2050.5,
-   "ffmc": 6237603176244.74,
+   "low": 2046.2,
+   "ffmc": 6217283274809.99,
    "pwc": 2067.9,
    "pmc": 2146.3,
    "official": {
@@ -128,12 +128,12 @@
    "sym": "BSE",
    "name": "BSE Ltd.",
    "sector": "Financial Services",
-   "last": 3990.8,
+   "last": 3970,
    "open": 4080,
    "prevClose": 4080,
    "high": 4088,
-   "low": 3972.9,
-   "ffmc": 1624729642533.46,
+   "low": 3961.6,
+   "ffmc": 1617761450893.59,
    "pwc": 3945.0,
    "pmc": 4052.6,
    "official": {
@@ -142,32 +142,15 @@
    }
   },
   {
-   "sym": "TATASTEEL",
-   "name": "Tata Steel Ltd.",
-   "sector": "Metals & Mining",
-   "last": 161.13,
-   "open": 163,
-   "prevClose": 163.02,
-   "high": 163.67,
-   "low": 160.21,
-   "ffmc": 1332534527705.7,
-   "pwc": 163.94,
-   "pmc": 165.75,
-   "official": {
-    "monthEndPdf": 1.14,
-    "mcwb": 1.3
-   }
-  },
-  {
    "sym": "SBIN",
    "name": "State Bank of India",
    "sector": "Financial Services",
-   "last": 1127,
+   "last": 1133.5,
    "open": 1134,
    "prevClose": 1135.7,
    "high": 1136.8,
    "low": 1121.8,
-   "ffmc": 4645796923406.51,
+   "ffmc": 4671762608837.19,
    "pwc": 1123.9,
    "pmc": 1164.5,
    "official": {
@@ -179,12 +162,12 @@
    "sym": "TCS",
    "name": "Tata Consultancy Services Ltd.",
    "sector": "Information Technology",
-   "last": 2522.5,
+   "last": 2522.3,
    "open": 2588.6,
    "prevClose": 2625.1,
    "high": 2595.8,
    "low": 2512.3,
-   "ffmc": 2568343430003.55,
+   "ffmc": 2568037989969.85,
    "pwc": 2572.5,
    "pmc": 2600.2,
    "official": {
@@ -193,15 +176,49 @@
    }
   },
   {
+   "sym": "TATASTEEL",
+   "name": "Tata Steel Ltd.",
+   "sector": "Metals & Mining",
+   "last": 161.4,
+   "open": 163,
+   "prevClose": 163.02,
+   "high": 163.67,
+   "low": 160.21,
+   "ffmc": 1335513367931.57,
+   "pwc": 163.94,
+   "pmc": 165.75,
+   "official": {
+    "monthEndPdf": 1.14,
+    "mcwb": 1.3
+   }
+  },
+  {
+   "sym": "INFY",
+   "name": "Infosys Ltd.",
+   "sector": "Information Technology",
+   "last": 1156,
+   "open": 1167,
+   "prevClose": 1176.7,
+   "high": 1170.8,
+   "low": 1144.5,
+   "ffmc": 4071695899566.01,
+   "pwc": 1151.3,
+   "pmc": 1184.4,
+   "official": {
+    "monthEndPdf": 3.46,
+    "mcwb": 3.92
+   }
+  },
+  {
    "sym": "BAJFINANCE",
    "name": "Bajaj Finance Ltd.",
    "sector": "Financial Services",
-   "last": 1080.1,
+   "last": 1084.8,
    "open": 1086,
    "prevClose": 1086,
    "high": 1087.6,
    "low": 1076,
-   "ffmc": 2992780601257.75,
+   "ffmc": 3006081848374.45,
    "pwc": 1080.0,
    "pmc": 1097.45,
    "official": {
@@ -213,12 +230,12 @@
    "sym": "LT",
    "name": "Larsen & Toubro Ltd.",
    "sector": "Construction",
-   "last": 4104.3,
+   "last": 4110,
    "open": 4129,
    "prevClose": 4132.4,
    "high": 4142.8,
-   "low": 4101.1,
-   "ffmc": 4792032577396.89,
+   "low": 4098,
+   "ffmc": 4797635655534.74,
    "pwc": 4108.5,
    "pmc": 4200.0,
    "official": {
@@ -227,49 +244,15 @@
    }
   },
   {
-   "sym": "KOTAKBANK",
-   "name": "Kotak Mahindra Bank Ltd.",
-   "sector": "Financial Services",
-   "last": 517.1,
-   "open": 516.9,
-   "prevClose": 519.7,
-   "high": 519.7,
-   "low": 513.45,
-   "ffmc": 3796206244244.31,
-   "pwc": 500.0,
-   "pmc": 511.55,
-   "official": {
-    "monthEndPdf": 3.12,
-    "mcwb": 3.19
-   }
-  },
-  {
-   "sym": "INFY",
-   "name": "Infosys Ltd.",
-   "sector": "Information Technology",
-   "last": 1149.8,
-   "open": 1167,
-   "prevClose": 1176.7,
-   "high": 1170.8,
-   "low": 1144.5,
-   "ffmc": 4049505861359.03,
-   "pwc": 1151.3,
-   "pmc": 1184.4,
-   "official": {
-    "monthEndPdf": 3.46,
-    "mcwb": 3.92
-   }
-  },
-  {
    "sym": "TRENT",
    "name": "Trent Ltd.",
    "sector": "Consumer Services",
-   "last": 3441.6,
+   "last": 3450,
    "open": 3325,
    "prevClose": 3325,
-   "high": 3454.8,
+   "high": 3465,
    "low": 3286.1,
-   "ffmc": 1141665314140.28,
+   "ffmc": 1144651361169.41,
    "pwc": 3273.0,
    "pmc": 3309.0,
    "official": {
@@ -278,15 +261,32 @@
    }
   },
   {
+   "sym": "KOTAKBANK",
+   "name": "Kotak Mahindra Bank Ltd.",
+   "sector": "Financial Services",
+   "last": 519.35,
+   "open": 516.9,
+   "prevClose": 519.7,
+   "high": 519.7,
+   "low": 513.45,
+   "ffmc": 3814199483359.03,
+   "pwc": 500.0,
+   "pmc": 511.55,
+   "official": {
+    "monthEndPdf": 3.12,
+    "mcwb": 3.19
+   }
+  },
+  {
    "sym": "ADANIPORTS",
    "name": "Adani Ports and Special Economic Zone Ltd.",
    "sector": "Services",
-   "last": 1916.8,
+   "last": 1904,
    "open": 1869,
    "prevClose": 1867.6,
    "high": 1919.8,
    "low": 1868.9,
-   "ffmc": 1497360910797.35,
+   "ffmc": 1488060532469.41,
    "pwc": 1880.0,
    "pmc": 1854.0,
    "official": {
@@ -295,15 +295,32 @@
    }
   },
   {
+   "sym": "AXISBANK",
+   "name": "Axis Bank Ltd.",
+   "sector": "Financial Services",
+   "last": 1408.8,
+   "open": 1402.8,
+   "prevClose": 1410.4,
+   "high": 1412.2,
+   "low": 1393.5,
+   "ffmc": 4041068583512.02,
+   "pwc": 1380.1,
+   "pmc": 1391.0,
+   "official": {
+    "monthEndPdf": 3.31,
+    "mcwb": 3.28
+   }
+  },
+  {
    "sym": "HINDALCO",
    "name": "Hindalco Industries Ltd.",
    "sector": "Metals & Mining",
-   "last": 915.65,
+   "last": 921.4,
    "open": 907.5,
    "prevClose": 910.3,
    "high": 929,
    "low": 907.5,
-   "ffmc": 1321832132053.03,
+   "ffmc": 1330350766219.18,
    "pwc": 923.0,
    "pmc": 927.3,
    "official": {
@@ -315,12 +332,12 @@
    "sym": "MARUTI",
    "name": "Maruti Suzuki India Ltd.",
    "sector": "Automobile and Auto Components",
-   "last": 13557,
+   "last": 13640,
    "open": 13599,
    "prevClose": 13600,
    "high": 13708,
    "low": 13340,
-   "ffmc": 1758987078127.99,
+   "ffmc": 1768973217257.67,
    "pwc": 13765.0,
    "pmc": 13880.0,
    "official": {
@@ -329,10 +346,44 @@
    }
   },
   {
+   "sym": "M&M",
+   "name": "Mahindra & Mahindra Ltd.",
+   "sector": "Automobile and Auto Components",
+   "last": 3428.2,
+   "open": 3380,
+   "prevClose": 3422,
+   "high": 3428.2,
+   "low": 3350.3,
+   "ffmc": 3054550404271.18,
+   "pwc": 3450.0,
+   "pmc": 3500.0,
+   "official": {
+    "monthEndPdf": 2.59,
+    "mcwb": 2.38
+   }
+  },
+  {
+   "sym": "TITAN",
+   "name": "Titan Company Ltd.",
+   "sector": "Consumer Durables",
+   "last": 4600.7,
+   "open": 4707,
+   "prevClose": 4710,
+   "high": 4719.3,
+   "low": 4577.2,
+   "ffmc": 1896208411170.92,
+   "pwc": 4675.3,
+   "pmc": 4715.0,
+   "official": {
+    "monthEndPdf": 1.61,
+    "mcwb": 1.72
+   }
+  },
+  {
    "sym": "EICHERMOT",
    "name": "Eicher Motors Ltd.",
    "sector": "Automobile and Auto Components",
-   "last": 8103.5,
+   "last": 8100,
    "open": 7900,
    "prevClose": 8070,
    "high": 8145,
@@ -346,32 +397,15 @@
    }
   },
   {
-   "sym": "M&M",
-   "name": "Mahindra & Mahindra Ltd.",
-   "sector": "Automobile and Auto Components",
-   "last": 3407.7,
-   "open": 3380,
-   "prevClose": 3422,
-   "high": 3422,
-   "low": 3350.3,
-   "ffmc": 3036552061652.23,
-   "pwc": 3450.0,
-   "pmc": 3500.0,
-   "official": {
-    "monthEndPdf": 2.59,
-    "mcwb": 2.38
-   }
-  },
-  {
    "sym": "SHRIRAMFIN",
    "name": "Shriram Finance Ltd.",
    "sector": "Financial Services",
-   "last": 919.5,
+   "last": 920.9,
    "open": 919,
    "prevClose": 920.6,
    "high": 924.9,
    "low": 905.35,
-   "ffmc": 1284088745851.79,
+   "ffmc": 1286533564766.27,
    "pwc": 923.5,
    "pmc": 939.4,
    "official": {
@@ -380,49 +414,15 @@
    }
   },
   {
-   "sym": "TITAN",
-   "name": "Titan Company Ltd.",
-   "sector": "Consumer Durables",
-   "last": 4604.1,
-   "open": 4707,
-   "prevClose": 4710,
-   "high": 4719.3,
-   "low": 4577.2,
-   "ffmc": 1898722565823.07,
-   "pwc": 4675.3,
-   "pmc": 4715.0,
-   "official": {
-    "monthEndPdf": 1.61,
-    "mcwb": 1.72
-   }
-  },
-  {
-   "sym": "AXISBANK",
-   "name": "Axis Bank Ltd.",
-   "sector": "Financial Services",
-   "last": 1396,
-   "open": 1402.8,
-   "prevClose": 1410.4,
-   "high": 1410.4,
-   "low": 1393.5,
-   "ffmc": 4003778768360.36,
-   "pwc": 1380.1,
-   "pmc": 1391.0,
-   "official": {
-    "monthEndPdf": 3.31,
-    "mcwb": 3.28
-   }
-  },
-  {
    "sym": "ETERNAL",
    "name": "Eternal Ltd.",
    "sector": "Consumer Services",
-   "last": 373.2,
+   "last": 373.6,
    "open": 372.7,
    "prevClose": 373.6,
    "high": 374.35,
    "low": 367.65,
-   "ffmc": 2698353862479.6,
+   "ffmc": 2699799151104.38,
    "pwc": 363.0,
    "pmc": 381.8,
    "official": {
@@ -431,49 +431,15 @@
    }
   },
   {
-   "sym": "BEL",
-   "name": "Bharat Electronics Ltd.",
-   "sector": "Capital Goods",
-   "last": 416.6,
-   "open": 418,
-   "prevClose": 419.55,
-   "high": 419.75,
-   "low": 413.45,
-   "ffmc": 1487239337574.35,
-   "pwc": 411.45,
-   "pmc": 410.65,
-   "official": {
-    "monthEndPdf": 1.22,
-    "mcwb": 1.24
-   }
-  },
-  {
-   "sym": "DRREDDY",
-   "name": "Dr. Reddy's Laboratories Ltd.",
-   "sector": "Healthcare",
-   "last": 1362.4,
-   "open": 1381.9,
-   "prevClose": 1378.3,
-   "high": 1383.5,
-   "low": 1348.2,
-   "ffmc": 829231387646.17,
-   "pwc": 1381.7,
-   "pmc": 1366.9,
-   "official": {
-    "monthEndPdf": 0.69,
-    "mcwb": 0.77
-   }
-  },
-  {
    "sym": "INDIGO",
    "name": "InterGlobe Aviation Ltd.",
    "sector": "Services",
-   "last": 5466,
+   "last": 5470,
    "open": 5575,
    "prevClose": 5644,
    "high": 5578.5,
-   "low": 5447.5,
-   "ffmc": 1234367589497.17,
+   "low": 5437.5,
+   "ffmc": 1234819077276.8,
    "pwc": 5659.6,
    "pmc": 5644.1,
    "official": {
@@ -482,66 +448,15 @@
    }
   },
   {
-   "sym": "NTPC",
-   "name": "NTPC Ltd.",
-   "sector": "Power",
-   "last": 326.5,
-   "open": 327.45,
-   "prevClose": 327.35,
-   "high": 329.3,
-   "low": 324.65,
-   "ffmc": 1546390518290.18,
-   "pwc": 319.75,
-   "pmc": 335.35,
-   "official": {
-    "monthEndPdf": 1.32,
-    "mcwb": 1.41
-   }
-  },
-  {
-   "sym": "ITC",
-   "name": "ITC Ltd.",
-   "sector": "Fast Moving Consumer Goods",
-   "last": 302.95,
-   "open": 308,
-   "prevClose": 308.25,
-   "high": 308.25,
-   "low": 302,
-   "ffmc": 2908912244040.85,
-   "pwc": 304.7,
-   "pmc": 310.55,
-   "official": {
-    "monthEndPdf": 2.48,
-    "mcwb": 2.4
-   }
-  },
-  {
-   "sym": "ADANIENT",
-   "name": "Adani Enterprises Ltd.",
-   "sector": "Metals & Mining",
-   "last": 2616.7,
-   "open": 2624,
-   "prevClose": 2618,
-   "high": 2636.1,
-   "low": 2576.3,
-   "ffmc": 883649754832.94,
-   "pwc": 2640.4,
-   "pmc": 2639.1,
-   "official": {
-    "monthEndPdf": 0.74,
-    "mcwb": 0.82
-   }
-  },
-  {
    "sym": "APOLLOHOSP",
    "name": "Apollo Hospitals Enterprise Ltd.",
    "sector": "Healthcare",
-   "last": 9047.5,
+   "last": 9108,
    "open": 9180,
    "prevClose": 9110,
    "high": 9194.5,
    "low": 8975.5,
-   "ffmc": 928477752942.85,
+   "ffmc": 934789738993.36,
    "pwc": 9128.0,
    "pmc": 9094.0,
    "official": {
@@ -550,253 +465,32 @@
    }
   },
   {
-   "sym": "ASIANPAINT",
-   "name": "Asian Paints Ltd.",
-   "sector": "Consumer Durables",
-   "last": 2568.7,
-   "open": 2548.2,
-   "prevClose": 2586.4,
-   "high": 2573.3,
-   "low": 2512.7,
-   "ffmc": 1157882553296.11,
-   "pwc": 2532.6,
-   "pmc": 2546.1,
+   "sym": "BEL",
+   "name": "Bharat Electronics Ltd.",
+   "sector": "Capital Goods",
+   "last": 417.5,
+   "open": 418,
+   "prevClose": 419.55,
+   "high": 419.75,
+   "low": 413.45,
+   "ffmc": 1491168163874.38,
+   "pwc": 411.45,
+   "pmc": 410.65,
    "official": {
-    "monthEndPdf": 0.95,
-    "mcwb": 0.98
-   }
-  },
-  {
-   "sym": "SUNPHARMA",
-   "name": "Sun Pharmaceutical Industries Ltd.",
-   "sector": "Healthcare",
-   "last": 1889.6,
-   "open": 1918,
-   "prevClose": 1913.4,
-   "high": 1925.2,
-   "low": 1888.8,
-   "ffmc": 1994793264291.23,
-   "pwc": 1899.9,
-   "pmc": 1970.0,
-   "official": {
-    "monthEndPdf": 1.73,
-    "mcwb": 1.76
-   }
-  },
-  {
-   "sym": "TECHM",
-   "name": "Tech Mahindra Ltd.",
-   "sector": "Information Technology",
-   "last": 903.2,
-   "open": 912,
-   "prevClose": 924.45,
-   "high": 918,
-   "low": 900,
-   "ffmc": 1144842697317.67,
-   "pwc": 906.95,
-   "pmc": 950.5,
-   "official": {
-    "monthEndPdf": 1.0,
-    "mcwb": 1.07
-   }
-  },
-  {
-   "sym": "BAJAJ-AUTO",
-   "name": "Bajaj Auto Ltd.",
-   "sector": "Automobile and Auto Components",
-   "last": 10300,
-   "open": 10213,
-   "prevClose": 10234,
-   "high": 10348,
-   "low": 10110,
-   "ffmc": 1120117951440.52,
-   "pwc": 10485.0,
-   "pmc": 10550.0,
-   "official": {
-    "monthEndPdf": 0.95,
-    "mcwb": 1.06
-   }
-  },
-  {
-   "sym": "HINDUNILVR",
-   "name": "Hindustan Unilever Ltd.",
-   "sector": "Fast Moving Consumer Goods",
-   "last": 2146.8,
-   "open": 2158,
-   "prevClose": 2176,
-   "high": 2165.1,
-   "low": 2131,
-   "ffmc": 1899588833097.03,
-   "pwc": 2117.2,
-   "pmc": 2146.7,
-   "official": {
-    "monthEndPdf": 1.58,
-    "mcwb": 1.55
-   }
-  },
-  {
-   "sym": "HCLTECH",
-   "name": "HCL Technologies Ltd.",
-   "sector": "Information Technology",
-   "last": 1388.6,
-   "open": 1419,
-   "prevClose": 1433.6,
-   "high": 1424.8,
-   "low": 1387.4,
-   "ffmc": 1458602345303.34,
-   "pwc": 1424.1,
-   "pmc": 1434.8,
-   "official": {
-    "monthEndPdf": 1.25,
-    "mcwb": 1.41
-   }
-  },
-  {
-   "sym": "POWERGRID",
-   "name": "Power Grid Corporation of India Ltd.",
-   "sector": "Power",
-   "last": 268.35,
-   "open": 271,
-   "prevClose": 271.55,
-   "high": 272.75,
-   "low": 268.2,
-   "ffmc": 1212052282695.81,
-   "pwc": 268.2,
-   "pmc": 279.75,
-   "official": {
-    "monthEndPdf": 1.05,
-    "mcwb": 1.12
-   }
-  },
-  {
-   "sym": "ONGC",
-   "name": "Oil & Natural Gas Corporation Ltd.",
-   "sector": "Oil Gas & Consumable Fuels",
-   "last": 221.02,
-   "open": 224.62,
-   "prevClose": 223.18,
-   "high": 225.8,
-   "low": 220.75,
-   "ffmc": 856296638866.82,
-   "pwc": 224.31,
-   "pmc": 223.4,
-   "official": {
-    "monthEndPdf": 0.72,
-    "mcwb": 0.82
-   }
-  },
-  {
-   "sym": "CIPLA",
-   "name": "Cipla Ltd.",
-   "sector": "Healthcare",
-   "last": 1432.7,
-   "open": 1451,
-   "prevClose": 1455.6,
-   "high": 1461.6,
-   "low": 1431.9,
-   "ffmc": 803801326055.99,
-   "pwc": 1439.9,
-   "pmc": 1455.3,
-   "official": {
-    "monthEndPdf": 0.68,
-    "mcwb": 0.73
-   }
-  },
-  {
-   "sym": "COALINDIA",
-   "name": "Coal India Ltd.",
-   "sector": "Oil Gas & Consumable Fuels",
-   "last": 390.75,
-   "open": 395.75,
-   "prevClose": 393.8,
-   "high": 397,
-   "low": 390.1,
-   "ffmc": 933525879371.19,
-   "pwc": 388.85,
-   "pmc": 390.95,
-   "official": {
-    "monthEndPdf": 0.78,
-    "mcwb": 0.87
-   }
-  },
-  {
-   "sym": "JIOFIN",
-   "name": "Jio Financial Services Ltd.",
-   "sector": "Financial Services",
-   "last": 218.97,
-   "open": 222.5,
-   "prevClose": 223.36,
-   "high": 222.85,
-   "low": 218.76,
-   "ffmc": 743676167478.45,
-   "pwc": 222.6,
-   "pmc": 224.55,
-   "official": {
-    "monthEndPdf": 0.61,
-    "mcwb": 0.63
-   }
-  },
-  {
-   "sym": "TMPV",
-   "name": "Tata Motors Passenger Vehicles Ltd.",
-   "sector": "Automobile and Auto Components",
-   "last": 264.15,
-   "open": 269.8,
-   "prevClose": 269.85,
-   "high": 270.3,
-   "low": 263.2,
-   "ffmc": 551091533428.94,
-   "pwc": 258.0,
-   "pmc": 260.85,
-   "official": {
-    "monthEndPdf": 0.45,
-    "mcwb": 0.52
-   }
-  },
-  {
-   "sym": "JSWSTEEL",
-   "name": "JSW Steel Ltd.",
-   "sector": "Metals & Mining",
-   "last": 1316,
-   "open": 1334.9,
-   "prevClose": 1333.4,
-   "high": 1339,
-   "low": 1312.4,
-   "ffmc": 1263024286133.3,
-   "pwc": 1321.2,
-   "pmc": 1332.4,
-   "official": {
-    "monthEndPdf": 1.06,
-    "mcwb": 1.12
-   }
-  },
-  {
-   "sym": "BAJAJFINSV",
-   "name": "Bajaj Finserv Ltd.",
-   "sector": "Financial Services",
-   "last": 1811.1,
-   "open": 1850,
-   "prevClose": 1839.1,
-   "high": 1859.9,
-   "low": 1805,
-   "ffmc": 1049357544864.15,
-   "pwc": 1849.0,
-   "pmc": 1884.1,
-   "official": {
-    "monthEndPdf": 0.91,
-    "mcwb": 0.91
+    "monthEndPdf": 1.22,
+    "mcwb": 1.24
    }
   },
   {
    "sym": "ULTRACEMCO",
    "name": "UltraTech Cement Ltd.",
    "sector": "Construction Materials",
-   "last": 12340,
+   "last": 12400,
    "open": 12606,
    "prevClose": 12606,
    "high": 12606,
-   "low": 12335,
-   "ffmc": 1456888824843.98,
+   "low": 12272,
+   "ffmc": 1463735328801.27,
    "pwc": 12578.0,
    "pmc": 12817.0,
    "official": {
@@ -805,32 +499,304 @@
    }
   },
   {
-   "sym": "SBILIFE",
-   "name": "SBI Life Insurance Company Ltd.",
-   "sector": "Financial Services",
-   "last": 1844.3,
-   "open": 1875.4,
-   "prevClose": 1885,
-   "high": 1880.2,
-   "low": 1838.1,
-   "ffmc": 825217287124.56,
-   "pwc": 1856.0,
-   "pmc": 1887.0,
+   "sym": "DRREDDY",
+   "name": "Dr. Reddy's Laboratories Ltd.",
+   "sector": "Healthcare",
+   "last": 1365.8,
+   "open": 1381.9,
+   "prevClose": 1378.3,
+   "high": 1383.5,
+   "low": 1348.2,
+   "ffmc": 831300814186.1,
+   "pwc": 1381.7,
+   "pmc": 1366.9,
    "official": {
-    "monthEndPdf": 0.7,
-    "mcwb": 0.7
+    "monthEndPdf": 0.69,
+    "mcwb": 0.77
+   }
+  },
+  {
+   "sym": "NTPC",
+   "name": "NTPC Ltd.",
+   "sector": "Power",
+   "last": 325,
+   "open": 327.45,
+   "prevClose": 327.35,
+   "high": 329.3,
+   "low": 324.35,
+   "ffmc": 1540229599890.61,
+   "pwc": 319.75,
+   "pmc": 335.35,
+   "official": {
+    "monthEndPdf": 1.32,
+    "mcwb": 1.41
+   }
+  },
+  {
+   "sym": "SUNPHARMA",
+   "name": "Sun Pharmaceutical Industries Ltd.",
+   "sector": "Healthcare",
+   "last": 1895.5,
+   "open": 1918,
+   "prevClose": 1913.4,
+   "high": 1925.2,
+   "low": 1884.3,
+   "ffmc": 2001657296169.42,
+   "pwc": 1899.9,
+   "pmc": 1970.0,
+   "official": {
+    "monthEndPdf": 1.73,
+    "mcwb": 1.76
+   }
+  },
+  {
+   "sym": "ITC",
+   "name": "ITC Ltd.",
+   "sector": "Fast Moving Consumer Goods",
+   "last": 303.5,
+   "open": 308,
+   "prevClose": 308.25,
+   "high": 308.25,
+   "low": 301.8,
+   "ffmc": 2918528482864.13,
+   "pwc": 304.7,
+   "pmc": 310.55,
+   "official": {
+    "monthEndPdf": 2.48,
+    "mcwb": 2.4
+   }
+  },
+  {
+   "sym": "ASIANPAINT",
+   "name": "Asian Paints Ltd.",
+   "sector": "Consumer Durables",
+   "last": 2573.8,
+   "open": 2548.2,
+   "prevClose": 2586.4,
+   "high": 2576.5,
+   "low": 2512.7,
+   "ffmc": 1160091134599.84,
+   "pwc": 2532.6,
+   "pmc": 2546.1,
+   "official": {
+    "monthEndPdf": 0.95,
+    "mcwb": 0.98
+   }
+  },
+  {
+   "sym": "ADANIENT",
+   "name": "Adani Enterprises Ltd.",
+   "sector": "Metals & Mining",
+   "last": 2610,
+   "open": 2624,
+   "prevClose": 2618,
+   "high": 2636.1,
+   "low": 2576.3,
+   "ffmc": 882533907363.85,
+   "pwc": 2640.4,
+   "pmc": 2639.1,
+   "official": {
+    "monthEndPdf": 0.74,
+    "mcwb": 0.82
+   }
+  },
+  {
+   "sym": "BAJAJ-AUTO",
+   "name": "Bajaj Auto Ltd.",
+   "sector": "Automobile and Auto Components",
+   "last": 10293,
+   "open": 10213,
+   "prevClose": 10234,
+   "high": 10348,
+   "low": 10110,
+   "ffmc": 1120009138738.81,
+   "pwc": 10485.0,
+   "pmc": 10550.0,
+   "official": {
+    "monthEndPdf": 0.95,
+    "mcwb": 1.06
+   }
+  },
+  {
+   "sym": "TECHM",
+   "name": "Tech Mahindra Ltd.",
+   "sector": "Information Technology",
+   "last": 906.5,
+   "open": 912,
+   "prevClose": 924.45,
+   "high": 918,
+   "low": 900,
+   "ffmc": 1149089193509.9,
+   "pwc": 906.95,
+   "pmc": 950.5,
+   "official": {
+    "monthEndPdf": 1.0,
+    "mcwb": 1.07
+   }
+  },
+  {
+   "sym": "HINDUNILVR",
+   "name": "Hindustan Unilever Ltd.",
+   "sector": "Fast Moving Consumer Goods",
+   "last": 2150.3,
+   "open": 2158,
+   "prevClose": 2176,
+   "high": 2165.1,
+   "low": 2131,
+   "ffmc": 1902685796445.2,
+   "pwc": 2117.2,
+   "pmc": 2146.7,
+   "official": {
+    "monthEndPdf": 1.58,
+    "mcwb": 1.55
+   }
+  },
+  {
+   "sym": "POWERGRID",
+   "name": "Power Grid Corporation of India Ltd.",
+   "sector": "Power",
+   "last": 266,
+   "open": 271,
+   "prevClose": 271.55,
+   "high": 272.75,
+   "low": 266,
+   "ffmc": 1201214259303.6,
+   "pwc": 268.2,
+   "pmc": 279.75,
+   "official": {
+    "monthEndPdf": 1.05,
+    "mcwb": 1.12
+   }
+  },
+  {
+   "sym": "HCLTECH",
+   "name": "HCL Technologies Ltd.",
+   "sector": "Information Technology",
+   "last": 1395,
+   "open": 1419,
+   "prevClose": 1433.6,
+   "high": 1424.8,
+   "low": 1387.4,
+   "ffmc": 1465747206236.97,
+   "pwc": 1424.1,
+   "pmc": 1434.8,
+   "official": {
+    "monthEndPdf": 1.25,
+    "mcwb": 1.41
+   }
+  },
+  {
+   "sym": "CIPLA",
+   "name": "Cipla Ltd.",
+   "sector": "Healthcare",
+   "last": 1433.2,
+   "open": 1451,
+   "prevClose": 1455.6,
+   "high": 1461.6,
+   "low": 1430.6,
+   "ffmc": 804418728094.01,
+   "pwc": 1439.9,
+   "pmc": 1455.3,
+   "official": {
+    "monthEndPdf": 0.68,
+    "mcwb": 0.73
+   }
+  },
+  {
+   "sym": "ONGC",
+   "name": "Oil & Natural Gas Corporation Ltd.",
+   "sector": "Oil Gas & Consumable Fuels",
+   "last": 221,
+   "open": 224.62,
+   "prevClose": 223.18,
+   "high": 225.8,
+   "low": 220.75,
+   "ffmc": 856064223240.6,
+   "pwc": 224.31,
+   "pmc": 223.4,
+   "official": {
+    "monthEndPdf": 0.72,
+    "mcwb": 0.82
+   }
+  },
+  {
+   "sym": "BAJAJFINSV",
+   "name": "Bajaj Finserv Ltd.",
+   "sector": "Financial Services",
+   "last": 1813,
+   "open": 1850,
+   "prevClose": 1839.1,
+   "high": 1859.9,
+   "low": 1800,
+   "ffmc": 1051038743074.25,
+   "pwc": 1849.0,
+   "pmc": 1884.1,
+   "official": {
+    "monthEndPdf": 0.91,
+    "mcwb": 0.91
+   }
+  },
+  {
+   "sym": "JIOFIN",
+   "name": "Jio Financial Services Ltd.",
+   "sector": "Financial Services",
+   "last": 219.3,
+   "open": 222.5,
+   "prevClose": 223.36,
+   "high": 222.85,
+   "low": 218.4,
+   "ffmc": 745001066776.41,
+   "pwc": 222.6,
+   "pmc": 224.55,
+   "official": {
+    "monthEndPdf": 0.61,
+    "mcwb": 0.63
+   }
+  },
+  {
+   "sym": "COALINDIA",
+   "name": "Coal India Ltd.",
+   "sector": "Oil Gas & Consumable Fuels",
+   "last": 392.1,
+   "open": 395.75,
+   "prevClose": 393.8,
+   "high": 397,
+   "low": 390.1,
+   "ffmc": 936751112735.62,
+   "pwc": 388.85,
+   "pmc": 390.95,
+   "official": {
+    "monthEndPdf": 0.78,
+    "mcwb": 0.87
+   }
+  },
+  {
+   "sym": "JSWSTEEL",
+   "name": "JSW Steel Ltd.",
+   "sector": "Metals & Mining",
+   "last": 1322.5,
+   "open": 1334.9,
+   "prevClose": 1333.4,
+   "high": 1339,
+   "low": 1311.6,
+   "ffmc": 1269745053904.44,
+   "pwc": 1321.2,
+   "pmc": 1332.4,
+   "official": {
+    "monthEndPdf": 1.06,
+    "mcwb": 1.12
    }
   },
   {
    "sym": "GRASIM",
    "name": "Grasim Industries Ltd.",
    "sector": "Construction Materials",
-   "last": 3119.8,
+   "last": 3112,
    "open": 3153.6,
    "prevClose": 3153.6,
    "high": 3156.2,
-   "low": 3112.2,
-   "ffmc": 1173910057098.9,
+   "low": 3096.9,
+   "ffmc": 1171237888394.66,
    "pwc": 3124.2,
    "pmc": 3239.0,
    "official": {
@@ -839,32 +805,49 @@
    }
   },
   {
-   "sym": "MAXHEALTH",
-   "name": "Max Healthcare Institute Ltd.",
-   "sector": "Healthcare",
-   "last": 1041.1,
-   "open": 1042.1,
-   "prevClose": 1034.8,
-   "high": 1045,
-   "low": 1024,
-   "ffmc": 772664363900.9,
-   "pwc": 1071.3,
-   "pmc": 1060.5,
+   "sym": "SBILIFE",
+   "name": "SBI Life Insurance Company Ltd.",
+   "sector": "Financial Services",
+   "last": 1842.4,
+   "open": 1875.4,
+   "prevClose": 1885,
+   "high": 1880.2,
+   "low": 1833.2,
+   "ffmc": 825889689716.06,
+   "pwc": 1856.0,
+   "pmc": 1887.0,
    "official": {
-    "monthEndPdf": 0.65,
-    "mcwb": 0.6
+    "monthEndPdf": 0.7,
+    "mcwb": 0.7
+   }
+  },
+  {
+   "sym": "TMPV",
+   "name": "Tata Motors Passenger Vehicles Ltd.",
+   "sector": "Automobile and Auto Components",
+   "last": 262.85,
+   "open": 269.8,
+   "prevClose": 269.85,
+   "high": 270.3,
+   "low": 262.85,
+   "ffmc": 548483186527.06,
+   "pwc": 258.0,
+   "pmc": 260.85,
+   "official": {
+    "monthEndPdf": 0.45,
+    "mcwb": 0.52
    }
   },
   {
    "sym": "NESTLEIND",
    "name": "Nestle India Ltd.",
    "sector": "Fast Moving Consumer Goods",
-   "last": 1288.3,
+   "last": 1286.6,
    "open": 1303.1,
    "prevClose": 1302.6,
    "high": 1305,
-   "low": 1280,
-   "ffmc": 920661379080.21,
+   "low": 1277.5,
+   "ffmc": 920017809960.85,
    "pwc": 1317.0,
    "pmc": 1323.8,
    "official": {
@@ -876,12 +859,12 @@
    "sym": "TATACONSUM",
    "name": "Tata Consumer Products Ltd.",
    "sector": "Fast Moving Consumer Goods",
-   "last": 1118.4,
+   "last": 1112,
    "open": 1134.5,
    "prevClose": 1133.4,
    "high": 1136.4,
-   "low": 1115.7,
-   "ffmc": 726316895954.56,
+   "low": 1108.2,
+   "ffmc": 722161415939.7,
    "pwc": 1155.0,
    "pmc": 1112.2,
    "official": {
@@ -890,15 +873,32 @@
    }
   },
   {
+   "sym": "MAXHEALTH",
+   "name": "Max Healthcare Institute Ltd.",
+   "sector": "Healthcare",
+   "last": 1048,
+   "open": 1042.1,
+   "prevClose": 1034.8,
+   "high": 1048,
+   "low": 1024,
+   "ffmc": 778158998047.42,
+   "pwc": 1071.3,
+   "pmc": 1060.5,
+   "official": {
+    "monthEndPdf": 0.65,
+    "mcwb": 0.6
+   }
+  },
+  {
    "sym": "HDFCLIFE",
    "name": "HDFC Life Insurance Company Ltd.",
    "sector": "Financial Services",
-   "last": 586.4,
+   "last": 585.45,
    "open": 591.5,
    "prevClose": 592.25,
    "high": 591.5,
-   "low": 584,
-   "ffmc": 628089465145.56,
+   "low": 583.3,
+   "ffmc": 628143111324.68,
    "pwc": 588.45,
    "pmc": 599.55,
    "official": {

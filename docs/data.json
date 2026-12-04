@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T21:28:05+05:30",
-  "generated_at_utc": "2026-12-03T15:58:05+00:00",
+  "generated_at": "2026-12-04T08:59:03+05:30",
+  "generated_at_utc": "2026-12-04T03:29:03+00:00",
   "failures": [
     {
       "source": "nse_ipo",
@@ -15,8 +15,12 @@
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/public-past-issues"
     },
     {
+      "source": "ipo_gmp",
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
+    },
+    {
       "source": "ipo_calendar",
-      "error": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
+      "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://ipowatch.in/upcoming-ipo-calendar-ipo-list/"
     },
     {
       "source": "ipo_gains",
@@ -42,7 +46,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-03T21:27:36+05:30",
+      "fetched_at": "2026-12-04T08:58:22+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -85,7 +89,7 @@
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
       "nse_topup_error": "HTTPError: 403 Client Error: Forbidden for url: https://www.nseindia.in/api/fiidiiTradeReact",
-      "fetched_at": "2026-12-03T21:27:37+05:30",
+      "fetched_at": "2026-12-04T08:58:24+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -120,7 +124,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-03T21:27:37+05:30",
+      "fetched_at": "2026-12-04T08:58:24+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -185,7 +189,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-03T21:27:38+05:30",
+      "fetched_at": "2026-12-04T08:58:25+05:30",
       "stale": false
     },
     "india_yields": {
@@ -204,7 +208,7 @@
       "spread_10y_2y": 0.45,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-03T21:27:39+05:30",
+      "fetched_at": "2026-12-04T08:58:27+05:30",
       "stale": false
     },
     "us_rates": {
@@ -222,38 +226,42 @@
           "date": "2026-12-02"
         },
         "us_2y": {
-          "value": 4.84,
-          "date": "2026-12-01"
+          "value": 4.86,
+          "date": "2026-12-02"
         },
         "us_5y": {
-          "value": 4.89,
-          "date": "2026-12-01"
+          "value": 4.91,
+          "date": "2026-12-02"
         },
         "us_10y": {
-          "value": 5.06,
-          "date": "2026-12-01"
+          "value": 5.07,
+          "date": "2026-12-02"
         },
         "us_30y": {
-          "value": 5.41,
-          "date": "2026-12-01"
+          "value": 5.42,
+          "date": "2026-12-02"
         },
         "us_10y_2y_spread": {
-          "value": 0.21,
-          "date": "2026-12-02"
+          "value": 0.22,
+          "date": "2026-12-03"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T21:27:41+05:30",
+      "fetched_at": "2026-12-04T08:58:29+05:30",
       "stale": false
     },
     "world_yields": {
       "latest": {
         "5": {
+          "US": {
+            "value": 4.92,
+            "date": "2026-12-03"
+          },
           "Japan": {
-            "value": 2.17,
-            "date": "2026-12-02"
+            "value": 2.193,
+            "date": "2026-12-03"
           },
           "UK": {
             "value": 4.9129,
@@ -273,9 +281,13 @@
           }
         },
         "10": {
+          "US": {
+            "value": 5.08,
+            "date": "2026-12-03"
+          },
           "Japan": {
-            "value": 2.783,
-            "date": "2026-12-02"
+            "value": 2.81,
+            "date": "2026-12-03"
           },
           "UK": {
             "value": 5.2348,
@@ -304,11 +316,10 @@
         "India",
         "China"
       ],
-      "errors": {
-        "US": "empty"
-      },
+      "errors": {},
       "unit": "percent",
       "daily": [
+        "US",
         "Germany",
         "UK",
         "Japan",
@@ -318,9 +329,11 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-03T21:27:53+05:30",
+      "fetched_at": "2026-12-04T08:58:47+05:30",
       "stale": false,
       "series_points": {
+        "y5_us": 730,
+        "y10_us": 730,
         "y5_jp": 1500,
         "y10_jp": 1500,
         "y5_uk": 1500,
@@ -335,12 +348,12 @@
     },
     "fx_spot": {
       "usd_inr": 92.874,
-      "as_of": "2026-12-03",
+      "as_of": "2026-12-04",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 104.988,
+      "dxy": 105.065,
       "dxy_as_of": "2026-12-03",
-      "dxy_at": "2026-12-03 10:47:00-05:00",
-      "fetched_at": "2026-12-03T21:27:54+05:30",
+      "dxy_at": "2026-12-03 22:18:00-05:00",
+      "fetched_at": "2026-12-04T08:58:48+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -827,7 +840,7 @@
         "furthest_open": "2026-12-04",
         "furthest_open_dmy": "04-Dec-2026",
         "furthest_company": "Travelstack Tech Limited",
-        "days_ahead": 1,
+        "days_ahead": 0,
         "forthcoming": 3
       },
       "circular_confirmed": 0,
@@ -1455,7 +1468,8 @@
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
       "fetched_at": "2026-12-03T21:27:55+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "HTTPError: 502 Server Error: Bad Gateway for url: https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/"
     },
     "ipo_calendar": {
       "issues": [
@@ -1624,7 +1638,7 @@
       "source": "ipowatch.in",
       "fetched_at": "2026-11-06T15:12:30+05:30",
       "stale": true,
-      "stale_reason": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
+      "stale_reason": "HTTPError: 502 Server Error: Bad Gateway for url: https://ipowatch.in/upcoming-ipo-calendar-ipo-list/"
     },
     "ipo_gains": {
       "listings": [
@@ -2459,32 +2473,32 @@
               "quarter": "2026-09-30",
               "revenue": 3306010000000.0,
               "net_income": 255480000000.0,
-              "age_days": 64
+              "age_days": 65
             },
             {
               "quarter": "2026-06-30",
               "revenue": 3094680000000.0,
               "net_income": 209460000000.0,
-              "age_days": 156
+              "age_days": 157
             },
             {
               "quarter": "2026-03-31",
               "revenue": 2940590000000.0,
               "net_income": 169710000000.0,
-              "age_days": 247
+              "age_days": 248
             },
             {
               "quarter": "2025-12-31",
               "revenue": 2649050000000.0,
               "net_income": 186450000000.0,
-              "age_days": 337
+              "age_days": 338
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 64,
+          "age_days": 65,
           "stale": false
         },
         "HDFCBANK.NS": {
@@ -2493,20 +2507,20 @@
               "quarter": "2025-06-30",
               "revenue": 853464600000.0,
               "net_income": 162579100000.0,
-              "age_days": 521
+              "age_days": 522
             },
             {
               "quarter": "2025-03-31",
               "revenue": 953058900000.0,
               "net_income": 153934600000.0,
-              "age_days": 612
+              "age_days": 613
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2025-06-30",
-          "age_days": 521,
+          "age_days": 522,
           "stale": true
         },
         "TCS.NS": {
@@ -2515,32 +2529,32 @@
               "quarter": "2026-09-30",
               "revenue": 731880000000.0,
               "net_income": 138840000000.0,
-              "age_days": 64
+              "age_days": 65
             },
             {
               "quarter": "2026-06-30",
               "revenue": 722750000000.0,
               "net_income": 133490000000.0,
-              "age_days": 156
+              "age_days": 157
             },
             {
               "quarter": "2026-03-31",
               "revenue": 706980000000.0,
               "net_income": 137180000000.0,
-              "age_days": 247
+              "age_days": 248
             },
             {
               "quarter": "2025-12-31",
               "revenue": 670870000000.0,
               "net_income": 106570000000.0,
-              "age_days": 337
+              "age_days": 338
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 64,
+          "age_days": 65,
           "stale": false
         },
         "INFY.NS": {
@@ -2549,32 +2563,32 @@
               "quarter": "2026-09-30",
               "revenue": 477836730000.0,
               "net_income": 75878058000.0,
-              "age_days": 64
+              "age_days": 65
             },
             {
               "quarter": "2026-06-30",
               "revenue": 471985668000.0,
               "net_income": 76063806000.0,
-              "age_days": 156
+              "age_days": 157
             },
             {
               "quarter": "2026-03-31",
               "revenue": 468084960000.0,
               "net_income": 85351206000.0,
-              "age_days": 247
+              "age_days": 248
             },
             {
               "quarter": "2025-12-31",
               "revenue": 473564526000.0,
               "net_income": 69376878000.0,
-              "age_days": 337
+              "age_days": 338
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
           "fx_used": 92.874,
           "latest_quarter": "2026-09-30",
-          "age_days": 64,
+          "age_days": 65,
           "stale": false
         },
         "ICICIBANK.NS": {
@@ -2583,32 +2597,32 @@
               "quarter": "2026-09-30",
               "revenue": 401531700000.0,
               "net_income": 163331800000.0,
-              "age_days": 64
+              "age_days": 65
             },
             {
               "quarter": "2026-06-30",
               "revenue": 383657400000.0,
               "net_income": 154400600000.0,
-              "age_days": 156
+              "age_days": 157
             },
             {
               "quarter": "2026-03-31",
               "revenue": 357423400000.0,
               "net_income": 147550600000.0,
-              "age_days": 247
+              "age_days": 248
             },
             {
               "quarter": "2025-12-31",
               "revenue": 352926000000.0,
               "net_income": 125379800000.0,
-              "age_days": 337
+              "age_days": 338
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 64,
+          "age_days": 65,
           "stale": false
         }
       },
@@ -2617,12 +2631,12 @@
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
-          "issue": "newest quarter 2025-06-30 is 521 days old"
+          "issue": "newest quarter 2025-06-30 is 522 days old"
         }
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-03T21:28:05+05:30",
+      "fetched_at": "2026-12-04T08:59:03+05:30",
       "stale": false
     }
   }

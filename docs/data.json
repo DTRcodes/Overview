@@ -1,7 +1,11 @@
 {
-  "generated_at": "2026-12-07T21:28:56+05:30",
-  "generated_at_utc": "2026-12-07T15:58:56+00:00",
+  "generated_at": "2026-12-08T08:34:55+05:30",
+  "generated_at_utc": "2026-12-08T03:04:55+00:00",
   "failures": [
+    {
+      "source": "rbi",
+      "error": "HTTPError: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/"
+    },
     {
       "source": "ipo_calendar",
       "error": "RuntimeError: ipowatch calendar parsed to 0 dated rows"
@@ -27,7 +31,8 @@
       "unit": "percent",
       "source": "rbi.org.in",
       "fetched_at": "2026-12-07T21:28:24+05:30",
-      "stale": false
+      "stale": true,
+      "stale_reason": "HTTPError: 418 Client Error: Unknown Code for url: https://www.rbi.org.in/"
     },
     "nse_fii_dii": {
       "flows": {
@@ -68,7 +73,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-07T21:28:25+05:30",
+      "fetched_at": "2026-12-08T08:34:21+05:30",
       "stale": false,
       "series_days": 21
     },
@@ -103,7 +108,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-07T21:28:26+05:30",
+      "fetched_at": "2026-12-08T08:34:21+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -168,7 +173,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-07T21:28:26+05:30",
+      "fetched_at": "2026-12-08T08:34:22+05:30",
       "stale": false
     },
     "india_yields": {
@@ -187,7 +192,7 @@
       "spread_10y_2y": 0.38,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-07T21:28:28+05:30",
+      "fetched_at": "2026-12-08T08:34:24+05:30",
       "stale": false
     },
     "us_rates": {
@@ -205,42 +210,42 @@
           "date": "2026-12-04"
         },
         "us_2y": {
-          "value": 4.86,
-          "date": "2026-12-03"
+          "value": 4.79,
+          "date": "2026-12-04"
         },
         "us_5y": {
-          "value": 4.92,
-          "date": "2026-12-03"
+          "value": 4.85,
+          "date": "2026-12-04"
         },
         "us_10y": {
-          "value": 5.08,
-          "date": "2026-12-03"
+          "value": 5.01,
+          "date": "2026-12-04"
         },
         "us_30y": {
-          "value": 5.42,
-          "date": "2026-12-03"
+          "value": 5.37,
+          "date": "2026-12-04"
         },
         "us_10y_2y_spread": {
           "value": 0.22,
-          "date": "2026-12-04"
+          "date": "2026-12-07"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-07T21:28:29+05:30",
+      "fetched_at": "2026-12-08T08:34:27+05:30",
       "stale": false
     },
     "world_yields": {
       "latest": {
         "5": {
           "US": {
-            "value": 4.92,
-            "date": "2026-12-03"
+            "value": 4.84,
+            "date": "2026-12-07"
           },
           "Japan": {
-            "value": 2.17,
-            "date": "2026-12-04"
+            "value": 2.167,
+            "date": "2026-12-07"
           },
           "UK": {
             "value": 4.9085,
@@ -261,12 +266,12 @@
         },
         "10": {
           "US": {
-            "value": 5.08,
-            "date": "2026-12-03"
+            "value": 5.01,
+            "date": "2026-12-07"
           },
           "Japan": {
-            "value": 2.783,
-            "date": "2026-12-04"
+            "value": 2.771,
+            "date": "2026-12-07"
           },
           "UK": {
             "value": 5.2402,
@@ -308,11 +313,11 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-07T21:28:39+05:30",
+      "fetched_at": "2026-12-08T08:34:38+05:30",
       "stale": false,
       "series_points": {
-        "y5_us": 730,
-        "y10_us": 730,
+        "y5_us": 732,
+        "y10_us": 732,
         "y5_jp": 1500,
         "y10_jp": 1500,
         "y5_uk": 1500,
@@ -326,75 +331,36 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 92.715,
-      "as_of": "2026-12-07",
+      "usd_inr": 92.71,
+      "as_of": "2026-12-08",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 104.66,
+      "dxy": 104.707,
       "dxy_as_of": "2026-12-07",
-      "dxy_at": "2026-12-07 10:48:00-05:00",
-      "fetched_at": "2026-12-07T21:28:40+05:30",
+      "dxy_at": "2026-12-07 21:54:00-05:00",
+      "fetched_at": "2026-12-08T08:34:39+05:30",
       "stale": false
     },
     "nse_ipo": {
-      "listing_today": [],
-      "awaiting": [
+      "listing_today": [
         {
           "company": "A J Packaging Limited",
           "symbol": "AJPACK",
           "tv": "NSE:AJPACK",
           "series": "SME",
           "price_range": "Rs.175 to Rs.180",
-          "issue_price": "191",
-          "listing_date": "-",
+          "issue_price": "180",
+          "listing_date": "08-DEC-2026",
           "ipo_closed": "03-DEC-2026",
-          "days_since_close": 4,
-          "expected_listing": "2026-12-08",
-          "expected_listing_dmy": "08-Dec-2026",
-          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
-          "lists_today_expected": false,
-          "listing_label": "Lists tomorrow",
-          "days_to_listing": 1,
+          "traded_today": false,
+          "listing_label": "Lists Today",
           "confirmed_listing": "2026-12-08",
           "confirmed_listing_dmy": "08-Dec-2026",
           "confirmed_by": "NSE circular December 07, 2026",
-          "circular_url": "https://nsearchives.nseindia.in/content/circulars/CML77815.zip",
-          "gmp": 9.0,
-          "gmp_est_listing": 5.0,
-          "gmp_est_gain_pct": 5.14,
-          "gmp_direction": "premium"
+          "circular_url": "https://nsearchives.nseindia.in/content/circulars/CML77815.zip"
         }
       ],
+      "awaiting": [],
       "open_now": [
-        {
-          "company": "Mehta Hitech Industries Limited",
-          "symbol": "MEHTAHITEC",
-          "tv": "NSE:MEHTAHITEC",
-          "price": "Rs.225 to Rs.240",
-          "opens": "08-Dec-2026",
-          "closes": "10-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-15",
-          "expected_listing_dmy": "15-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        },
-        {
-          "company": "Milestone Gears Limited",
-          "symbol": "MILEGEARS",
-          "tv": "NSE:MILEGEARS",
-          "price": "Rs.211 to Rs.222",
-          "opens": "08-Dec-2026",
-          "closes": "10-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-15",
-          "expected_listing_dmy": "15-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        },
         {
           "company": "Aditya Creative Ornaments Limited",
           "symbol": "ACOL",
@@ -408,7 +374,7 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         },
         {
           "company": "InCred Holdings Limited",
@@ -423,7 +389,7 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         },
         {
           "company": "Veritas Finance Limited",
@@ -438,41 +404,11 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         }
       ],
       "current": [
         {
-          "company": "Mehta Hitech Industries Limited",
-          "symbol": "MEHTAHITEC",
-          "tv": "NSE:MEHTAHITEC",
-          "price": "Rs.225 to Rs.240",
-          "opens": "08-Dec-2026",
-          "closes": "10-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-15",
-          "expected_listing_dmy": "15-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        },
-        {
-          "company": "Milestone Gears Limited",
-          "symbol": "MILEGEARS",
-          "tv": "NSE:MILEGEARS",
-          "price": "Rs.211 to Rs.222",
-          "opens": "08-Dec-2026",
-          "closes": "10-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-15",
-          "expected_listing_dmy": "15-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        },
-        {
           "company": "Aditya Creative Ornaments Limited",
           "symbol": "ACOL",
           "tv": "NSE:ACOL",
@@ -485,7 +421,7 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         },
         {
           "company": "InCred Holdings Limited",
@@ -500,7 +436,7 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         },
         {
           "company": "Veritas Finance Limited",
@@ -515,10 +451,18 @@
           "expected_listing": "2026-12-16",
           "expected_listing_dmy": "16-Dec-2026",
           "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens Wednesday"
+          "listing_label": "Opens tomorrow"
         }
       ],
       "recent_past": [
+        {
+          "company": "Encube Ethicals Limited",
+          "symbol": "ENCUBE",
+          "tv": "NSE:ENCUBE",
+          "price_range": "Rs 625 to Rs.657",
+          "issue_price": "-",
+          "listing_date": "-"
+        },
         {
           "company": "Monomark Engineering (India) Limited",
           "symbol": "MONOMARK",
@@ -540,16 +484,16 @@
           "symbol": "MATANGI",
           "tv": "NSE:MATANGI",
           "price_range": "Rs.163 to Rs.172",
-          "issue_price": "    99",
-          "listing_date": "-"
+          "issue_price": "   172",
+          "listing_date": "08-DEC-2026"
         },
         {
           "company": "A J Packaging Limited",
           "symbol": "AJPACK",
           "tv": "NSE:AJPACK",
           "price_range": "Rs.175 to Rs.180",
-          "issue_price": "191",
-          "listing_date": "-"
+          "issue_price": "180",
+          "listing_date": "08-DEC-2026"
         },
         {
           "company": "Airpro Technology India Limited",
@@ -816,11 +760,11 @@
           "listing_date": "05-OCT-2026"
         },
         {
-          "company": "Runwal Enterprises Limited",
-          "symbol": "RUNWALENTR",
-          "tv": "NSE:RUNWALENTR",
-          "price_range": "Rs.290 to Rs.302",
-          "issue_price": "   305",
+          "company": "German Green Steel and Power Limited",
+          "symbol": "GERMAN",
+          "tv": "NSE:GERMAN",
+          "price_range": "Rs.132 to Rs.139",
+          "issue_price": "   139",
           "listing_date": "05-OCT-2026"
         },
         {
@@ -830,30 +774,20 @@
           "price_range": "Rs.258 to Rs.272",
           "issue_price": "   272",
           "listing_date": "05-OCT-2026"
-        },
-        {
-          "company": "German Green Steel and Power Limited",
-          "symbol": "GERMAN",
-          "tv": "NSE:GERMAN",
-          "price_range": "Rs.132 to Rs.139",
-          "issue_price": "   139",
-          "listing_date": "05-OCT-2026"
         }
       ],
-      "past_total": 1503,
+      "past_total": 1504,
       "tv_watchlist": [
         "NSE:AJPACK",
-        "NSE:MEHTAHITEC",
-        "NSE:MILEGEARS",
         "NSE:ACOL",
         "NSE:INCRDFIN",
         "NSE:VERITASFIN"
       ],
       "deduped_from_open": [],
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
-      "as_of": "2026-12-07",
+      "as_of": "2026-12-08",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-07T21:28:42+05:30",
+      "fetched_at": "2026-12-08T08:34:42+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -861,37 +795,37 @@
         "furthest_open": "2026-12-09",
         "furthest_open_dmy": "09-Dec-2026",
         "furthest_company": "Veritas Finance Limited",
-        "days_ahead": 2,
-        "forthcoming": 5
+        "days_ahead": 1,
+        "forthcoming": 3
       },
       "circular_confirmed": 1,
-      "gmp_matched": 1
+      "gmp_matched": 0
     },
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "A J Packaging Limited",
-          "match": "ajpackaging",
           "board": "SME",
-          "circular_date": "December 07, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77815.zip",
-          "subject": "Listing of Equity Shares of A J Packaging Limited (SME IPO)",
+          "circular_date": "December 07, 2026",
+          "company": "A J Packaging Limited",
           "confirmed_listing": "2026-12-08",
-          "symbol": "AJPACK",
           "confirmed_listing_dmy": "08-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "ajpackaging",
+          "subject": "Listing of Equity Shares of A J Packaging Limited (SME IPO)",
+          "symbol": "AJPACK"
         },
         {
-          "company": "Matangi Rubber Limited",
-          "match": "matangirubber",
           "board": "mainboard",
-          "circular_date": "December 07, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77810.zip",
-          "subject": "Listing of Equity Shares of Matangi Rubber Limited (IPO)",
+          "circular_date": "December 07, 2026",
+          "company": "Matangi Rubber Limited",
           "confirmed_listing": "2026-12-08",
-          "symbol": "MATANGI",
           "confirmed_listing_dmy": "08-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "matangirubber",
+          "subject": "Listing of Equity Shares of Matangi Rubber Limited (IPO)",
+          "symbol": "MATANGI"
         },
         {
           "board": "SME",
@@ -1341,49 +1275,29 @@
       "confirmed": 52,
       "checked": 76,
       "remembered": 126,
-      "as_of": "2026-12-07T21:28:45+05:30",
+      "as_of": "2026-12-08T08:34:43+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-07T21:28:45+05:30",
+      "fetched_at": "2026-12-08T08:34:43+05:30",
       "stale": false
     },
     "ipo_listing_live": {
-      "date": "2026-12-07",
-      "listed_today": [],
+      "date": "2026-12-08",
+      "listed_today": [
+        "AJPACK"
+      ],
       "live": [],
-      "no_quote_yet": [],
+      "no_quote_yet": [
+        "AJPACK"
+      ],
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-07T21:28:46+05:30",
+      "fetched_at": "2026-12-08T08:34:44+05:30",
       "stale": false
     },
     "ipo_gmp": {
       "current": [
-        {
-          "company": "A J Packaging",
-          "board": "mainboard",
-          "gmp": 9.0,
-          "price_band_upper": 175.0,
-          "est_listing": 5.0,
-          "est_gain_pct": 5.14,
-          "direction": "premium",
-          "window": "1 Dec - 3 Dec",
-          "status": "NSE Emerge",
-          "match": "ajpackaging"
-        },
-        {
-          "company": "Matangi Rubber",
-          "board": "mainboard",
-          "gmp": 12.0,
-          "price_band_upper": 163.0,
-          "est_listing": 6.98,
-          "est_gain_pct": 7.36,
-          "direction": "premium",
-          "window": "1 Dec - 3 Dec",
-          "status": "Mainboard",
-          "match": "matangirubber"
-        },
         {
           "company": "Swara Baby Products",
           "board": "mainboard",
@@ -1409,18 +1323,6 @@
           "match": "monomarkengineering"
         },
         {
-          "company": "Vishwas Refoils & Consumer",
-          "board": "mainboard",
-          "gmp": 1.0,
-          "price_band_upper": 85.0,
-          "est_listing": 1.11,
-          "est_gain_pct": 1.18,
-          "direction": "premium",
-          "window": "3 Dec - 7 Dec",
-          "status": "BSE SME",
-          "match": "vishwasrefoilsconsumer"
-        },
-        {
           "company": "Encube Ethicals",
           "board": "mainboard",
           "gmp": 228.0,
@@ -1433,6 +1335,18 @@
           "match": "encubeethicals"
         },
         {
+          "company": "Vishwas Refoils & Consumer",
+          "board": "mainboard",
+          "gmp": 1.0,
+          "price_band_upper": 85.0,
+          "est_listing": 1.11,
+          "est_gain_pct": 1.18,
+          "direction": "premium",
+          "window": "3 Dec - 7 Dec",
+          "status": "BSE SME",
+          "match": "vishwasrefoilsconsumer"
+        },
+        {
           "company": "Travelstack Tech",
           "board": "mainboard",
           "gmp": 1.0,
@@ -1443,18 +1357,6 @@
           "window": "4 Dec - 8 Dec",
           "status": "Mainboard",
           "match": "travelstacktech"
-        },
-        {
-          "company": "Integris Medtech",
-          "board": "mainboard",
-          "gmp": 12.0,
-          "price_band_upper": 450.0,
-          "est_listing": 2.54,
-          "est_gain_pct": 2.67,
-          "direction": "premium",
-          "window": "4 Dec - 8 Dec",
-          "status": "Mainboard",
-          "match": "integrismedtech"
         },
         {
           "company": "Tmc Transformers",
@@ -1479,14 +1381,50 @@
           "window": "4 Dec - 8 Dec",
           "status": "NSE Emerge",
           "match": "shreebalajeetapespackaging"
+        },
+        {
+          "company": "Integris Medtech",
+          "board": "mainboard",
+          "gmp": 12.0,
+          "price_band_upper": 450.0,
+          "est_listing": 2.54,
+          "est_gain_pct": 2.67,
+          "direction": "premium",
+          "window": "4 Dec - 8 Dec",
+          "status": "Mainboard",
+          "match": "integrismedtech"
+        },
+        {
+          "company": "Gujarat Victory Forgings",
+          "board": "mainboard",
+          "gmp": 13.0,
+          "price_band_upper": 142.0,
+          "est_listing": 8.55,
+          "est_gain_pct": 9.15,
+          "direction": "premium",
+          "window": "7 Dec - 9 Dec",
+          "status": "Mainboard",
+          "match": "gujaratvictoryforgings"
+        },
+        {
+          "company": "Cloud Interiors",
+          "board": "mainboard",
+          "gmp": 0.0,
+          "price_band_upper": 64.0,
+          "est_listing": 0.0,
+          "est_gain_pct": 0.0,
+          "direction": "flat",
+          "window": "7 Dec - 9 Dec",
+          "status": "BSE SME",
+          "match": "cloudinteriors"
         }
       ],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-07T21:28:46+05:30",
+      "as_of": "2026-12-08T08:34:44+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-07T21:28:46+05:30",
+      "fetched_at": "2026-12-08T08:34:44+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2438,12 +2376,12 @@
       "cohorts": [
         {
           "label": "last 3 months",
-          "count": 70,
-          "from": "2026-09-07",
+          "count": 67,
+          "from": "2026-09-08",
           "to": "2026-12-04",
-          "median_listing_pct": 4.73,
-          "median_intra_pop_pct": 4.73,
-          "median_intra_close_pct": 1.02,
+          "median_listing_pct": 3.9,
+          "median_intra_pop_pct": 4.11,
+          "median_intra_close_pct": 0.3,
           "positive_open_pct": 65.7
         },
         {
@@ -2479,7 +2417,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-07T21:28:54+05:30",
+      "fetched_at": "2026-12-08T08:34:53+05:30",
       "stale": false
     },
     "earnings": {
@@ -2490,32 +2428,32 @@
               "quarter": "2026-09-30",
               "revenue": 3306010000000.0,
               "net_income": 255480000000.0,
-              "age_days": 68
+              "age_days": 69
             },
             {
               "quarter": "2026-06-30",
               "revenue": 3094680000000.0,
               "net_income": 209460000000.0,
-              "age_days": 160
+              "age_days": 161
             },
             {
               "quarter": "2026-03-31",
               "revenue": 2940590000000.0,
               "net_income": 169710000000.0,
-              "age_days": 251
+              "age_days": 252
             },
             {
               "quarter": "2025-12-31",
               "revenue": 2649050000000.0,
               "net_income": 186450000000.0,
-              "age_days": 341
+              "age_days": 342
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 68,
+          "age_days": 69,
           "stale": false
         },
         "HDFCBANK.NS": {
@@ -2524,20 +2462,20 @@
               "quarter": "2025-06-30",
               "revenue": 853464600000.0,
               "net_income": 162579100000.0,
-              "age_days": 525
+              "age_days": 526
             },
             {
               "quarter": "2025-03-31",
               "revenue": 953058900000.0,
               "net_income": 153934600000.0,
-              "age_days": 616
+              "age_days": 617
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2025-06-30",
-          "age_days": 525,
+          "age_days": 526,
           "stale": true
         },
         "TCS.NS": {
@@ -2546,66 +2484,66 @@
               "quarter": "2026-09-30",
               "revenue": 731880000000.0,
               "net_income": 138840000000.0,
-              "age_days": 68
+              "age_days": 69
             },
             {
               "quarter": "2026-06-30",
               "revenue": 722750000000.0,
               "net_income": 133490000000.0,
-              "age_days": 160
+              "age_days": 161
             },
             {
               "quarter": "2026-03-31",
               "revenue": 706980000000.0,
               "net_income": 137180000000.0,
-              "age_days": 251
+              "age_days": 252
             },
             {
               "quarter": "2025-12-31",
               "revenue": 670870000000.0,
               "net_income": 106570000000.0,
-              "age_days": 341
+              "age_days": 342
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 68,
+          "age_days": 69,
           "stale": false
         },
         "INFY.NS": {
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 477018675000.0,
-              "net_income": 75748155000.0,
-              "age_days": 68
+              "revenue": 476992949999.99994,
+              "net_income": 75744070000.0,
+              "age_days": 69
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 471177630000.0,
-              "net_income": 75933585000.0,
-              "age_days": 160
+              "revenue": 471152219999.99994,
+              "net_income": 75929490000.0,
+              "age_days": 161
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 467283600000.0,
-              "net_income": 85205085000.0,
-              "age_days": 251
+              "revenue": 467258399999.99994,
+              "net_income": 85200490000.0,
+              "age_days": 252
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 472753785000.0,
-              "net_income": 69258105000.0,
-              "age_days": 341
+              "revenue": 472728289999.99994,
+              "net_income": 69254370000.0,
+              "age_days": 342
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.715,
+          "fx_used": 92.71,
           "latest_quarter": "2026-09-30",
-          "age_days": 68,
+          "age_days": 69,
           "stale": false
         },
         "ICICIBANK.NS": {
@@ -2614,46 +2552,46 @@
               "quarter": "2026-09-30",
               "revenue": 401531700000.0,
               "net_income": 163331800000.0,
-              "age_days": 68
+              "age_days": 69
             },
             {
               "quarter": "2026-06-30",
               "revenue": 383657400000.0,
               "net_income": 154400600000.0,
-              "age_days": 160
+              "age_days": 161
             },
             {
               "quarter": "2026-03-31",
               "revenue": 357423400000.0,
               "net_income": 147550600000.0,
-              "age_days": 251
+              "age_days": 252
             },
             {
               "quarter": "2025-12-31",
               "revenue": 352926000000.0,
               "net_income": 125379800000.0,
-              "age_days": 341
+              "age_days": 342
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 68,
+          "age_days": 69,
           "stale": false
         }
       },
       "unit": "INR",
-      "usd_inr": 92.715,
+      "usd_inr": 92.71,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
-          "issue": "newest quarter 2025-06-30 is 525 days old"
+          "issue": "newest quarter 2025-06-30 is 526 days old"
         }
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-07T21:28:56+05:30",
+      "fetched_at": "2026-12-08T08:34:55+05:30",
       "stale": false
     }
   }

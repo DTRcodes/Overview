@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T20:48:39+05:30",
-  "generated_at_utc": "2026-12-09T15:18:39+00:00",
+  "generated_at": "2026-12-09T23:45:47+05:30",
+  "generated_at_utc": "2026-12-09T18:15:47+00:00",
   "failures": [
     {
       "source": "ipo_calendar",
@@ -26,7 +26,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-09T20:48:07+05:30",
+      "fetched_at": "2026-12-09T23:45:17+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -68,7 +68,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-09T20:48:08+05:30",
+      "fetched_at": "2026-12-09T23:45:18+05:30",
       "stale": false,
       "series_days": 21
     },
@@ -103,7 +103,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-09T20:48:08+05:30",
+      "fetched_at": "2026-12-09T23:45:18+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -168,7 +168,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-09T20:48:08+05:30",
+      "fetched_at": "2026-12-09T23:45:19+05:30",
       "stale": false
     },
     "india_yields": {
@@ -187,7 +187,7 @@
       "spread_10y_2y": 0.39,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-09T20:48:10+05:30",
+      "fetched_at": "2026-12-09T23:45:20+05:30",
       "stale": false
     },
     "us_rates": {
@@ -228,7 +228,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-09T20:48:12+05:30",
+      "fetched_at": "2026-12-09T23:45:22+05:30",
       "stale": false
     },
     "world_yields": {
@@ -308,7 +308,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-09T20:48:22+05:30",
+      "fetched_at": "2026-12-09T23:45:30+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 733,
@@ -329,10 +329,10 @@
       "usd_inr": 92.427,
       "as_of": "2026-12-09",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 104.618,
+      "dxy": 104.732,
       "dxy_as_of": "2026-12-09",
-      "dxy_at": "2026-12-09 10:08:00-05:00",
-      "fetched_at": "2026-12-09T20:48:23+05:30",
+      "dxy_at": "2026-12-09 13:05:00-05:00",
+      "fetched_at": "2026-12-09T23:45:32+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -814,7 +814,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-09",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-09T20:48:25+05:30",
+      "fetched_at": "2026-12-09T23:45:34+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -835,11 +835,12 @@
           "match": "encubeethicals",
           "board": "mainboard",
           "circular_date": "December 09, 2026",
-          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77850.pdf",
+          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77864.zip",
           "subject": "Listing of Equity Shares of Encube Ethicals Limited (IPO)",
-          "confirmed_listing": null,
+          "confirmed_listing": "2026-12-10",
           "symbol": "ENCUBE",
-          "date_pending": true
+          "confirmed_listing_dmy": "10-Dec-2026",
+          "date_pending": false
         },
         {
           "board": "mainboard",
@@ -1301,13 +1302,13 @@
           "symbol": "MONEYVIEW"
         }
       ],
-      "confirmed": 54,
+      "confirmed": 55,
       "checked": 79,
-      "remembered": 131,
-      "as_of": "2026-12-09T20:48:26+05:30",
+      "remembered": 132,
+      "as_of": "2026-12-09T23:45:35+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-09T20:48:26+05:30",
+      "fetched_at": "2026-12-09T23:45:35+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1318,7 +1319,7 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-09T20:48:26+05:30",
+      "fetched_at": "2026-12-09T23:45:36+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1446,10 +1447,10 @@
       ],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-09T20:48:26+05:30",
+      "as_of": "2026-12-09T23:45:36+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-09T20:48:26+05:30",
+      "fetched_at": "2026-12-09T23:45:36+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2442,7 +2443,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-09T20:48:37+05:30",
+      "fetched_at": "2026-12-09T23:45:44+05:30",
       "stale": false
     },
     "earnings": {
@@ -2616,7 +2617,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-09T20:48:39+05:30",
+      "fetched_at": "2026-12-09T23:45:47+05:30",
       "stale": false
     }
   }

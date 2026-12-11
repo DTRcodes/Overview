@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T00:03:19+05:30",
-  "generated_at_utc": "2026-12-11T18:33:19+00:00",
+  "generated_at": "2026-12-12T02:44:47+05:30",
+  "generated_at_utc": "2026-12-11T21:14:47+00:00",
   "failures": [
     {
       "source": "ipo_gmp",
@@ -30,7 +30,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-12T00:02:46+05:30",
+      "fetched_at": "2026-12-12T02:44:14+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -72,7 +72,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-12T00:02:47+05:30",
+      "fetched_at": "2026-12-12T02:44:16+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -107,7 +107,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-12T00:02:47+05:30",
+      "fetched_at": "2026-12-12T02:44:17+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -172,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-12T00:02:48+05:30",
+      "fetched_at": "2026-12-12T02:44:17+05:30",
       "stale": false
     },
     "india_yields": {
@@ -191,7 +191,7 @@
       "spread_10y_2y": 0.31,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-12T00:02:49+05:30",
+      "fetched_at": "2026-12-12T02:44:19+05:30",
       "stale": false
     },
     "us_rates": {
@@ -232,15 +232,15 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-12T00:02:51+05:30",
+      "fetched_at": "2026-12-12T02:44:21+05:30",
       "stale": false
     },
     "world_yields": {
       "latest": {
         "5": {
           "US": {
-            "value": 4.78,
-            "date": "2026-12-10"
+            "value": 4.73,
+            "date": "2026-12-11"
           },
           "Japan": {
             "value": 2.086,
@@ -265,8 +265,8 @@
         },
         "10": {
           "US": {
-            "value": 4.93,
-            "date": "2026-12-10"
+            "value": 4.88,
+            "date": "2026-12-11"
           },
           "Japan": {
             "value": 2.681,
@@ -312,11 +312,11 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-12T00:03:00+05:30",
+      "fetched_at": "2026-12-12T02:44:30+05:30",
       "stale": false,
       "series_points": {
-        "y5_us": 735,
-        "y10_us": 735,
+        "y5_us": 736,
+        "y10_us": 736,
         "y5_jp": 1500,
         "y10_jp": 1500,
         "y5_uk": 1500,
@@ -333,10 +333,10 @@
       "usd_inr": 92.318,
       "as_of": "2026-12-11",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 105.544,
+      "dxy": 105.505,
       "dxy_as_of": "2026-12-11",
-      "dxy_at": "2026-12-11 13:22:00-05:00",
-      "fetched_at": "2026-12-12T00:03:02+05:30",
+      "dxy_at": "2026-12-11 16:04:00-05:00",
+      "fetched_at": "2026-12-12T02:44:31+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -790,7 +790,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-12",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-12T00:03:03+05:30",
+      "fetched_at": "2026-12-12T02:44:33+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -807,40 +807,40 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Gujarat Victory Forgings Limited",
-          "match": "gujaratvictoryforgings",
           "board": "mainboard",
-          "circular_date": "December 11, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77935.zip",
+          "circular_date": "December 11, 2026",
+          "company": "Gujarat Victory Forgings Limited",
+          "confirmed_listing": "2026-12-14",
+          "confirmed_listing_dmy": "14-Dec-2026",
+          "date_pending": false,
+          "match": "gujaratvictoryforgings",
           "subject": "Listing of Equity Shares of Gujarat Victory Forgings Limited (IPO)",
-          "confirmed_listing": "2026-12-14",
-          "symbol": "GUJVICTORY",
-          "confirmed_listing_dmy": "14-Dec-2026",
-          "date_pending": false
+          "symbol": "GUJVICTORY"
         },
         {
-          "company": "Shreyas Fabtech Limited",
-          "match": "shreyasfabtech",
           "board": "SME",
-          "circular_date": "December 11, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77923.zip",
-          "subject": "Listing of Equity Shares of Shreyas Fabtech Limited (SME IPO)",
+          "circular_date": "December 11, 2026",
+          "company": "Shreyas Fabtech Limited",
           "confirmed_listing": "2026-12-14",
-          "symbol": "SFABTECH",
           "confirmed_listing_dmy": "14-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "shreyasfabtech",
+          "subject": "Listing of Equity Shares of Shreyas Fabtech Limited (SME IPO)",
+          "symbol": "SFABTECH"
         },
         {
-          "company": "Yogiraj Powertech Limited",
-          "match": "yogirajpowertech",
           "board": "SME",
-          "circular_date": "December 11, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77922.zip",
-          "subject": "Listing of Equity Shares of Yogiraj Powertech Limited (SME IPO)",
+          "circular_date": "December 11, 2026",
+          "company": "Yogiraj Powertech Limited",
           "confirmed_listing": "2026-12-14",
-          "symbol": "YOGIRAJ",
           "confirmed_listing_dmy": "14-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "yogirajpowertech",
+          "subject": "Listing of Equity Shares of Yogiraj Powertech Limited (SME IPO)",
+          "symbol": "YOGIRAJ"
         },
         {
           "board": "mainboard",
@@ -1284,10 +1284,10 @@
       "confirmed": 62,
       "checked": 86,
       "remembered": 143,
-      "as_of": "2026-12-12T00:03:07+05:30",
+      "as_of": "2026-12-12T02:44:34+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-12T00:03:07+05:30",
+      "fetched_at": "2026-12-12T02:44:34+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1298,7 +1298,7 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-12T00:03:08+05:30",
+      "fetched_at": "2026-12-12T02:44:34+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1617,7 +1617,8 @@
           "open": 114.0,
           "close": 119.7,
           "gain_open_pct": 0.0,
-          "gain_close_pct": 5.0
+          "gain_close_pct": 5.0,
+          "price_source": "bhavcopy"
         },
         {
           "high": 210.0,
@@ -2245,8 +2246,8 @@
         }
       ],
       "resolved_total": 1018,
-      "added_this_run": 1,
-      "bhavcopy_calls": 1,
+      "added_this_run": 0,
+      "bhavcopy_calls": 0,
       "corrections": [],
       "verified_against_bhavcopy": 40,
       "awaiting_bhavcopy": [],
@@ -2422,7 +2423,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-12T00:03:17+05:30",
+      "fetched_at": "2026-12-12T02:44:46+05:30",
       "stale": false
     },
     "earnings": {
@@ -2596,7 +2597,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-12T00:03:19+05:30",
+      "fetched_at": "2026-12-12T02:44:47+05:30",
       "stale": false
     }
   }

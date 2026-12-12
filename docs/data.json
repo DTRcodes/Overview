@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:44:47+05:30",
-  "generated_at_utc": "2026-12-11T21:14:47+00:00",
+  "generated_at": "2026-12-12T12:09:12+05:30",
+  "generated_at_utc": "2026-12-12T06:39:12+00:00",
   "failures": [
     {
       "source": "ipo_gmp",
@@ -30,7 +30,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-12T02:44:14+05:30",
+      "fetched_at": "2026-12-12T12:08:43+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -72,7 +72,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-12T02:44:16+05:30",
+      "fetched_at": "2026-12-12T12:08:45+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -107,7 +107,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-12T02:44:17+05:30",
+      "fetched_at": "2026-12-12T12:08:46+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -172,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-12T02:44:17+05:30",
+      "fetched_at": "2026-12-12T12:08:46+05:30",
       "stale": false
     },
     "india_yields": {
@@ -191,7 +191,7 @@
       "spread_10y_2y": 0.31,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-12T02:44:19+05:30",
+      "fetched_at": "2026-12-12T12:08:48+05:30",
       "stale": false
     },
     "us_rates": {
@@ -210,29 +210,29 @@
         },
         "us_2y": {
           "value": 4.78,
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         "us_5y": {
           "value": 4.78,
-          "date": "2026-12-09"
+          "date": "2026-12-10"
         },
         "us_10y": {
-          "value": 4.92,
-          "date": "2026-12-09"
+          "value": 4.93,
+          "date": "2026-12-10"
         },
         "us_30y": {
-          "value": 5.31,
-          "date": "2026-12-09"
+          "value": 5.3,
+          "date": "2026-12-10"
         },
         "us_10y_2y_spread": {
-          "value": 0.15,
-          "date": "2026-12-10"
+          "value": 0.14,
+          "date": "2026-12-11"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-12T02:44:21+05:30",
+      "fetched_at": "2026-12-12T12:08:51+05:30",
       "stale": false
     },
     "world_yields": {
@@ -312,7 +312,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-12T02:44:30+05:30",
+      "fetched_at": "2026-12-12T12:08:58+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 736,
@@ -330,13 +330,13 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 92.318,
-      "as_of": "2026-12-11",
+      "usd_inr": 92.42,
+      "as_of": "2026-12-12",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 105.505,
+      "dxy": 105.493,
       "dxy_as_of": "2026-12-11",
-      "dxy_at": "2026-12-11 16:04:00-05:00",
-      "fetched_at": "2026-12-12T02:44:31+05:30",
+      "dxy_at": "2026-12-11 16:59:00-05:00",
+      "fetched_at": "2026-12-12T12:08:59+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -459,18 +459,18 @@
       ],
       "recent_past": [
         {
-          "company": "Mehta Hitech Industries Limited",
-          "symbol": "MEHTAHITEC",
-          "tv": "NSE:MEHTAHITEC",
-          "price_range": "Rs.225 to Rs.240",
-          "issue_price": "-",
-          "listing_date": "-"
-        },
-        {
           "company": "Milestone Gears Limited",
           "symbol": "MILEGEARS",
           "tv": "NSE:MILEGEARS",
           "price_range": "Rs.211 to Rs.222",
+          "issue_price": "-",
+          "listing_date": "-"
+        },
+        {
+          "company": "Mehta Hitech Industries Limited",
+          "symbol": "MEHTAHITEC",
+          "tv": "NSE:MEHTAHITEC",
+          "price_range": "Rs.225 to Rs.240",
           "issue_price": "-",
           "listing_date": "-"
         },
@@ -499,19 +499,19 @@
           "listing_date": "-"
         },
         {
-          "company": "Travelstack Tech Limited",
-          "symbol": "TRAVELPLUS",
-          "tv": "NSE:TRAVELPLUS",
-          "price_range": "Rs. 166 to Rs. 175",
-          "issue_price": "   175",
-          "listing_date": "11-DEC-2026"
-        },
-        {
           "company": "Integris Medtech Limited",
           "symbol": "INTEGRIS",
           "tv": "NSE:INTEGRIS",
           "price_range": "Rs 450 to Rs.473",
           "issue_price": "   473",
+          "listing_date": "11-DEC-2026"
+        },
+        {
+          "company": "Travelstack Tech Limited",
+          "symbol": "TRAVELPLUS",
+          "tv": "NSE:TRAVELPLUS",
+          "price_range": "Rs. 166 to Rs. 175",
+          "issue_price": "   175",
           "listing_date": "11-DEC-2026"
         },
         {
@@ -707,11 +707,11 @@
           "listing_date": "23-OCT-2026"
         },
         {
-          "company": "Sahajanand Medical Technologies Limited",
-          "symbol": "SMT",
-          "tv": "NSE:SMT",
-          "price_range": "Rs.327 to Rs.344",
-          "issue_price": "   344",
+          "company": "Tonbo Imaging India Limited",
+          "symbol": "TONBO",
+          "tv": "NSE:TONBO",
+          "price_range": "Rs.665 to Rs.700",
+          "issue_price": "   700",
           "listing_date": "23-OCT-2026"
         },
         {
@@ -723,11 +723,11 @@
           "listing_date": "23-OCT-2026"
         },
         {
-          "company": "Tonbo Imaging India Limited",
-          "symbol": "TONBO",
-          "tv": "NSE:TONBO",
-          "price_range": "Rs.665 to Rs.700",
-          "issue_price": "   700",
+          "company": "Sahajanand Medical Technologies Limited",
+          "symbol": "SMT",
+          "tv": "NSE:SMT",
+          "price_range": "Rs.327 to Rs.344",
+          "issue_price": "   344",
           "listing_date": "23-OCT-2026"
         },
         {
@@ -790,7 +790,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-12",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-12T02:44:33+05:30",
+      "fetched_at": "2026-12-12T12:09:01+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -1284,10 +1284,10 @@
       "confirmed": 62,
       "checked": 86,
       "remembered": 143,
-      "as_of": "2026-12-12T02:44:34+05:30",
+      "as_of": "2026-12-12T12:09:01+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-12T02:44:34+05:30",
+      "fetched_at": "2026-12-12T12:09:01+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1298,7 +1298,7 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-12T02:44:34+05:30",
+      "fetched_at": "2026-12-12T12:09:02+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -2423,7 +2423,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-12T02:44:46+05:30",
+      "fetched_at": "2026-12-12T12:09:10+05:30",
       "stale": false
     },
     "earnings": {
@@ -2522,32 +2522,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 474976110000.0,
-              "net_income": 75423806000.0,
+              "revenue": 475500900000.0,
+              "net_income": 75507140000.0,
               "age_days": 73
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 469160076000.0,
-              "net_income": 75608442000.0,
+              "revenue": 469678440000.0,
+              "net_income": 75691980000.0,
               "age_days": 165
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 465282720000.0,
-              "net_income": 84840242000.0,
+              "revenue": 465796800000.0,
+              "net_income": 84933980000.0,
               "age_days": 256
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 470729482000.0,
-              "net_income": 68961546000.0,
+              "revenue": 471249580000.0,
+              "net_income": 69037740000.0,
               "age_days": 346
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.318,
+          "fx_used": 92.42,
           "latest_quarter": "2026-09-30",
           "age_days": 73,
           "stale": false
@@ -2588,7 +2588,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 92.318,
+      "usd_inr": 92.42,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2597,7 +2597,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-12T02:44:47+05:30",
+      "fetched_at": "2026-12-12T12:09:12+05:30",
       "stale": false
     }
   }

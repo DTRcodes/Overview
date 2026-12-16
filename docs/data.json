@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T19:10:57+05:30",
-  "generated_at_utc": "2026-12-16T13:40:57+00:00",
+  "generated_at": "2026-12-16T21:03:50+05:30",
+  "generated_at_utc": "2026-12-16T15:33:50+00:00",
   "failures": [
     {
       "source": "ipo_gmp",
@@ -30,36 +30,36 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-16T19:10:22+05:30",
+      "fetched_at": "2026-12-16T21:03:13+05:30",
       "stale": false
     },
     "nse_fii_dii": {
       "flows": {
         "fii": {
-          "date": "16-Dec-2026",
-          "buy": 15165.96,
-          "sell": 13181.55,
-          "net": 1984.41
+          "buy": 15165.9599609375,
+          "sell": 13181.5498046875,
+          "net": 1984.41015625,
+          "view": "BULLISH"
         },
         "dii": {
-          "date": "16-Dec-2026",
-          "buy": 16890.94,
-          "sell": 17317.3,
-          "net": -426.36
+          "buy": 16890.939453125,
+          "sell": 17317.30078125,
+          "net": -426.361328125,
+          "view": "BEARISH"
         }
       },
       "fno": {
-        "fii_call_oi_chg": 79168.0,
-        "fii_put_oi_chg": -11257.0,
-        "fii_fut_amt": -143.4599609375,
-        "fii_fut_oi_chg": -732.0,
-        "fii_fut_oi": -86881.0,
+        "fii_call_oi_chg": -101315.0,
+        "fii_put_oi_chg": 32946.0,
+        "fii_fut_amt": -1587.840087890625,
+        "fii_fut_oi_chg": -8872.0,
+        "fii_fut_oi": -95753.0,
         "fut_view": "BEARISH",
-        "call_view": "BULLISH",
-        "put_view": "BULLISH"
+        "call_view": "BEARISH",
+        "put_view": "BEARISH"
       },
       "as_of": "2026-12-16",
-      "window_days": 23,
+      "window_days": 22,
       "months_advertised": [
         "2026-June",
         "2026-July",
@@ -70,44 +70,44 @@
         "2026-December"
       ],
       "unit": "INR crore",
-      "via": "nseindia for 2026-12-16, sensibull window behind at 2026-12-15",
+      "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-16T19:10:23+05:30",
+      "fetched_at": "2026-12-16T21:03:15+05:30",
       "stale": false,
-      "series_days": 23
+      "series_days": 22
     },
     "fii_derivatives": {
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "participants": {
         "client": {
-          "index_fut_long": 162375.0,
-          "index_fut_short": 77681.0,
-          "index_fut_net": 84694.0,
-          "stock_fut_net": 3055910.0
+          "index_fut_long": 177174.0,
+          "index_fut_short": 76491.0,
+          "index_fut_net": 100683.0,
+          "stock_fut_net": 3071710.0
         },
         "dii": {
-          "index_fut_long": 43173.0,
-          "index_fut_short": 28793.0,
-          "index_fut_net": 14380.0,
-          "stock_fut_net": -4136523.0
+          "index_fut_long": 43585.0,
+          "index_fut_short": 28943.0,
+          "index_fut_net": 14642.0,
+          "stock_fut_net": -4130923.0
         },
         "fii": {
-          "index_fut_long": 46592.0,
-          "index_fut_short": 133473.0,
-          "index_fut_net": -86881.0,
-          "stock_fut_net": 755930.0
+          "index_fut_long": 44675.0,
+          "index_fut_short": 140428.0,
+          "index_fut_net": -95753.0,
+          "stock_fut_net": 721769.0
         },
         "pro": {
-          "index_fut_long": 32528.0,
-          "index_fut_short": 44721.0,
-          "index_fut_net": -12193.0,
-          "stock_fut_net": 324683.0
+          "index_fut_long": 29795.0,
+          "index_fut_short": 49367.0,
+          "index_fut_net": -19572.0,
+          "stock_fut_net": 337444.0
         }
       },
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-16T19:10:24+05:30",
+      "fetched_at": "2026-12-16T21:03:16+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -172,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-16T19:10:24+05:30",
+      "fetched_at": "2026-12-16T21:03:16+05:30",
       "stale": false
     },
     "india_yields": {
@@ -191,7 +191,7 @@
       "spread_10y_2y": 0.61,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-16T19:10:25+05:30",
+      "fetched_at": "2026-12-16T21:03:18+05:30",
       "stale": false
     },
     "us_rates": {
@@ -206,7 +206,7 @@
         },
         "fed_effective": {
           "value": 4.14,
-          "date": "2026-12-14"
+          "date": "2026-12-15"
         },
         "us_2y": {
           "value": 4.72,
@@ -232,7 +232,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-16T19:10:28+05:30",
+      "fetched_at": "2026-12-16T21:03:21+05:30",
       "stale": false
     },
     "world_yields": {
@@ -312,7 +312,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-16T19:10:38+05:30",
+      "fetched_at": "2026-12-16T21:03:29+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 738,
@@ -333,10 +333,10 @@
       "usd_inr": 92.08,
       "as_of": "2026-12-16",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 106.322,
+      "dxy": 106.383,
       "dxy_as_of": "2026-12-16",
-      "dxy_at": "2026-12-16 08:30:00-05:00",
-      "fetched_at": "2026-12-16T19:10:40+05:30",
+      "dxy_at": "2026-12-16 10:23:00-05:00",
+      "fetched_at": "2026-12-16T21:03:31+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -958,7 +958,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-16",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-16T19:10:41+05:30",
+      "fetched_at": "2026-12-16T21:03:34+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -975,28 +975,28 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Lalbaba Engineering Limited",
-          "match": "lalbabaengineering",
           "board": "mainboard",
-          "circular_date": "December 16, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78020.zip",
-          "subject": "Listing of Equity Shares of Lalbaba Engineering Limited (IPO)",
+          "circular_date": "December 16, 2026",
+          "company": "Lalbaba Engineering Limited",
           "confirmed_listing": "2026-12-17",
-          "symbol": "LALBABA",
           "confirmed_listing_dmy": "17-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "lalbabaengineering",
+          "subject": "Listing of Equity Shares of Lalbaba Engineering Limited (IPO)",
+          "symbol": "LALBABA"
         },
         {
-          "company": "Social Worth Technologies Limited",
-          "match": "socialworthtechnologies",
           "board": "mainboard",
-          "circular_date": "December 16, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78001.zip",
-          "subject": "Listing of Equity Shares of Social Worth Technologies Limited (IPO)",
+          "circular_date": "December 16, 2026",
+          "company": "Social Worth Technologies Limited",
           "confirmed_listing": "2026-12-17",
-          "symbol": "FIBE",
           "confirmed_listing_dmy": "17-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "socialworthtechnologies",
+          "subject": "Listing of Equity Shares of Social Worth Technologies Limited (IPO)",
+          "symbol": "FIBE"
         },
         {
           "board": "mainboard",
@@ -1455,10 +1455,10 @@
       "confirmed": 69,
       "checked": 93,
       "remembered": 156,
-      "as_of": "2026-12-16T19:10:47+05:30",
+      "as_of": "2026-12-16T21:03:34+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-16T19:10:47+05:30",
+      "fetched_at": "2026-12-16T21:03:34+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1475,7 +1475,7 @@
       ],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-16T19:10:48+05:30",
+      "fetched_at": "2026-12-16T21:03:36+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1914,7 +1914,8 @@
           "open": 105.9,
           "close": 105.8,
           "gain_open_pct": -0.09,
-          "gain_close_pct": -0.19
+          "gain_close_pct": -0.19,
+          "price_source": "bhavcopy"
         },
         {
           "high": 83.0,
@@ -2542,8 +2543,8 @@
         }
       ],
       "resolved_total": 1021,
-      "added_this_run": 1,
-      "bhavcopy_calls": 1,
+      "added_this_run": 0,
+      "bhavcopy_calls": 0,
       "corrections": [],
       "verified_against_bhavcopy": 40,
       "awaiting_bhavcopy": [],
@@ -2719,7 +2720,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-16T19:10:55+05:30",
+      "fetched_at": "2026-12-16T21:03:47+05:30",
       "stale": false
     },
     "earnings": {
@@ -2893,7 +2894,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-16T19:10:57+05:30",
+      "fetched_at": "2026-12-16T21:03:50+05:30",
       "stale": false
     }
   }

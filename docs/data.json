@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:30:04+05:30",
-  "generated_at_utc": "2026-12-15T22:00:04+00:00",
+  "generated_at": "2026-12-16T06:08:33+05:30",
+  "generated_at_utc": "2026-12-16T00:38:33+00:00",
   "failures": [
     {
       "source": "ipo_calendar",
@@ -26,7 +26,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-16T03:29:20+05:30",
+      "fetched_at": "2026-12-16T06:07:54+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -68,7 +68,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-16T03:29:21+05:30",
+      "fetched_at": "2026-12-16T06:07:56+05:30",
       "stale": false,
       "series_days": 22
     },
@@ -103,7 +103,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-16T03:29:22+05:30",
+      "fetched_at": "2026-12-16T06:07:56+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -168,7 +168,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-16T03:29:22+05:30",
+      "fetched_at": "2026-12-16T06:07:57+05:30",
       "stale": false
     },
     "india_yields": {
@@ -187,7 +187,7 @@
       "spread_10y_2y": 0.75,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-16T03:29:24+05:30",
+      "fetched_at": "2026-12-16T06:07:59+05:30",
       "stale": false
     },
     "us_rates": {
@@ -221,14 +221,14 @@
           "date": "2026-12-14"
         },
         "us_10y_2y_spread": {
-          "value": 0.14,
-          "date": "2026-12-14"
+          "value": 0.17,
+          "date": "2026-12-15"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-16T03:29:26+05:30",
+      "fetched_at": "2026-12-16T06:08:02+05:30",
       "stale": false
     },
     "world_yields": {
@@ -239,8 +239,8 @@
             "date": "2026-12-15"
           },
           "Japan": {
-            "value": 2.025,
-            "date": "2026-12-14"
+            "value": 2.055,
+            "date": "2026-12-15"
           },
           "UK": {
             "value": 4.6686,
@@ -265,8 +265,8 @@
             "date": "2026-12-15"
           },
           "Japan": {
-            "value": 2.591,
-            "date": "2026-12-14"
+            "value": 2.621,
+            "date": "2026-12-15"
           },
           "UK": {
             "value": 4.9878,
@@ -308,7 +308,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-16T03:29:41+05:30",
+      "fetched_at": "2026-12-16T06:08:16+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 738,
@@ -326,40 +326,35 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 91.98,
+      "usd_inr": 92.1829,
       "as_of": "2026-12-15",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 105.813,
+      "dxy": 105.807,
       "dxy_as_of": "2026-12-15",
-      "dxy_at": "2026-12-15 16:49:00-05:00",
-      "fetched_at": "2026-12-16T03:29:42+05:30",
+      "dxy_at": "2026-12-15 18:04:00-05:00",
+      "fetched_at": "2026-12-16T06:08:17+05:30",
       "stale": false
     },
     "nse_ipo": {
-      "listing_today": [],
-      "awaiting": [
+      "listing_today": [
         {
           "company": "Aditya Creative Ornaments Limited",
           "symbol": "ACOL",
           "tv": "NSE:ACOL",
           "series": "SME",
           "price_range": "Rs.101 to Rs.106",
-          "issue_price": "-",
-          "listing_date": "-",
+          "issue_price": "106",
+          "listing_date": "16-DEC-2026",
           "ipo_closed": "11-DEC-2026",
-          "days_since_close": 5,
-          "expected_listing": "2026-12-16",
-          "expected_listing_dmy": "16-Dec-2026",
-          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
-          "lists_today_expected": true,
+          "traded_today": false,
           "listing_label": "Lists Today",
-          "days_to_listing": 0,
           "confirmed_listing": "2026-12-16",
           "confirmed_listing_dmy": "16-Dec-2026",
           "confirmed_by": "NSE circular December 15, 2026",
           "circular_url": "https://nsearchives.nseindia.in/content/circulars/CML77983.zip"
         }
       ],
+      "awaiting": [],
       "open_now": [
         {
           "company": "APPL Containers Limited",
@@ -534,14 +529,6 @@
           "listing_date": "-"
         },
         {
-          "company": "Lalbaba Engineering Limited",
-          "symbol": "LALBABA",
-          "tv": "NSE:LALBABA",
-          "price_range": "Rs.400 to Rs.422",
-          "issue_price": "-",
-          "listing_date": "-"
-        },
-        {
           "company": "Social Worth Technologies Limited",
           "symbol": "FIBE",
           "tv": "NSE:FIBE",
@@ -550,10 +537,10 @@
           "listing_date": "-"
         },
         {
-          "company": "Veritas Finance Limited",
-          "symbol": "VERITASFIN",
-          "tv": "NSE:VERITASFIN",
-          "price_range": "Rs.333 to Rs.351",
+          "company": "Lalbaba Engineering Limited",
+          "symbol": "LALBABA",
+          "tv": "NSE:LALBABA",
+          "price_range": "Rs.400 to Rs.422",
           "issue_price": "-",
           "listing_date": "-"
         },
@@ -562,24 +549,32 @@
           "symbol": "INCRDFIN",
           "tv": "NSE:INCRDFIN",
           "price_range": "Rs.123 to Rs.130",
-          "issue_price": "-",
-          "listing_date": "-"
+          "issue_price": "   130",
+          "listing_date": "16-DEC-2026"
+        },
+        {
+          "company": "Veritas Finance Limited",
+          "symbol": "VERITASFIN",
+          "tv": "NSE:VERITASFIN",
+          "price_range": "Rs.333 to Rs.351",
+          "issue_price": "   351",
+          "listing_date": "16-DEC-2026"
         },
         {
           "company": "Adani Enterprises Limited",
-          "symbol": "AELNCD4",
-          "tv": "NSE:AELNCD4",
+          "symbol": "9AEL29",
+          "tv": "NSE:9AEL29",
           "price_range": "Rs.1000",
-          "issue_price": "-",
-          "listing_date": "-"
+          "issue_price": "  1000",
+          "listing_date": "16-DEC-2026"
         },
         {
           "company": "Aditya Creative Ornaments Limited",
           "symbol": "ACOL",
           "tv": "NSE:ACOL",
           "price_range": "Rs.101 to Rs.106",
-          "issue_price": "-",
-          "listing_date": "-"
+          "issue_price": "106",
+          "listing_date": "16-DEC-2026"
         },
         {
           "company": "Mehta Hitech Industries Limited",
@@ -662,19 +657,19 @@
           "listing_date": "10-DEC-2026"
         },
         {
-          "company": "Monomark Engineering (India) Limited",
-          "symbol": "MONOMARK",
-          "tv": "NSE:MONOMARK",
-          "price_range": "Rs.60 to Rs.65",
-          "issue_price": "    65",
-          "listing_date": "09-DEC-2026"
-        },
-        {
           "company": "Swara Baby Products Limited",
           "symbol": "SWARA",
           "tv": "NSE:SWARA",
           "price_range": "Rs.105 to Rs.111",
           "issue_price": "   111",
+          "listing_date": "09-DEC-2026"
+        },
+        {
+          "company": "Monomark Engineering (India) Limited",
+          "symbol": "MONOMARK",
+          "tv": "NSE:MONOMARK",
+          "price_range": "Rs.60 to Rs.65",
+          "issue_price": "    65",
           "listing_date": "09-DEC-2026"
         },
         {
@@ -806,14 +801,6 @@
           "listing_date": "02-NOV-2026"
         },
         {
-          "company": "Jio Platforms Limited",
-          "symbol": "JPL",
-          "tv": "NSE:JPL",
-          "price_range": "Rs.1065 to Rs.1119",
-          "issue_price": "  1119",
-          "listing_date": "28-OCT-2026"
-        },
-        {
           "company": "Paras Healthcare Limited",
           "symbol": "PARASHLTH",
           "tv": "NSE:PARASHLTH",
@@ -822,12 +809,12 @@
           "listing_date": "28-OCT-2026"
         },
         {
-          "company": "Bonfiglioli Transmissions Limited",
-          "symbol": "BONFIG",
-          "tv": "NSE:BONFIG",
-          "price_range": "Rs.558 to Rs.586",
-          "issue_price": "   586",
-          "listing_date": "23-OCT-2026"
+          "company": "Jio Platforms Limited",
+          "symbol": "JPL",
+          "tv": "NSE:JPL",
+          "price_range": "Rs.1065 to Rs.1119",
+          "issue_price": "  1119",
+          "listing_date": "28-OCT-2026"
         },
         {
           "company": "Sahajanand Medical Technologies Limited",
@@ -835,6 +822,14 @@
           "tv": "NSE:SMT",
           "price_range": "Rs.327 to Rs.344",
           "issue_price": "   344",
+          "listing_date": "23-OCT-2026"
+        },
+        {
+          "company": "Tonbo Imaging India Limited",
+          "symbol": "TONBO",
+          "tv": "NSE:TONBO",
+          "price_range": "Rs.665 to Rs.700",
+          "issue_price": "   700",
           "listing_date": "23-OCT-2026"
         }
       ],
@@ -850,7 +845,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-16",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-16T03:29:45+05:30",
+      "fetched_at": "2026-12-16T06:08:20+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -867,40 +862,40 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Veritas Finance Limited",
-          "match": "veritasfinance",
           "board": "mainboard",
-          "circular_date": "December 15, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77994.zip",
+          "circular_date": "December 15, 2026",
+          "company": "Veritas Finance Limited",
+          "confirmed_listing": "2026-12-16",
+          "confirmed_listing_dmy": "16-Dec-2026",
+          "date_pending": false,
+          "match": "veritasfinance",
           "subject": "Listing of Equity Shares of Veritas Finance Limited (IPO)",
-          "confirmed_listing": "2026-12-16",
-          "symbol": "VERITASFIN",
-          "confirmed_listing_dmy": "16-Dec-2026",
-          "date_pending": false
+          "symbol": "VERITASFIN"
         },
         {
-          "company": "InCred Holdings Limited",
-          "match": "incredholdings",
           "board": "mainboard",
-          "circular_date": "December 15, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77987.zip",
-          "subject": "Listing of Equity Shares of InCred Holdings Limited (IPO)",
+          "circular_date": "December 15, 2026",
+          "company": "InCred Holdings Limited",
           "confirmed_listing": "2026-12-16",
-          "symbol": "INCRDFIN",
           "confirmed_listing_dmy": "16-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "incredholdings",
+          "subject": "Listing of Equity Shares of InCred Holdings Limited (IPO)",
+          "symbol": "INCRDFIN"
         },
         {
-          "company": "Aditya Creative Ornaments Limited",
-          "match": "adityacreativeornaments",
           "board": "SME",
-          "circular_date": "December 15, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML77983.zip",
-          "subject": "Listing of Equity Shares of Aditya Creative Ornaments Limited (SME IPO) ",
+          "circular_date": "December 15, 2026",
+          "company": "Aditya Creative Ornaments Limited",
           "confirmed_listing": "2026-12-16",
-          "symbol": "ACOL",
           "confirmed_listing_dmy": "16-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "adityacreativeornaments",
+          "subject": "Listing of Equity Shares of Aditya Creative Ornaments Limited (SME IPO) ",
+          "symbol": "ACOL"
         },
         {
           "board": "mainboard",
@@ -1345,21 +1340,27 @@
       "confirmed": 67,
       "checked": 91,
       "remembered": 152,
-      "as_of": "2026-12-16T03:29:50+05:30",
+      "as_of": "2026-12-16T06:08:20+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-16T03:29:50+05:30",
+      "fetched_at": "2026-12-16T06:08:20+05:30",
       "stale": false
     },
     "ipo_listing_live": {
       "date": "2026-12-16",
-      "listed_today": [],
+      "listed_today": [
+        "ACOL"
+      ],
       "live": [],
-      "no_quote_yet": [],
-      "excluded_migrations": [],
+      "no_quote_yet": [
+        "ACOL"
+      ],
+      "excluded_migrations": [
+        "129DCCL28A"
+      ],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-16T03:29:51+05:30",
+      "fetched_at": "2026-12-16T06:08:20+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -1607,10 +1608,10 @@
       ],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-16T03:29:51+05:30",
+      "as_of": "2026-12-16T06:08:22+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-16T03:29:51+05:30",
+      "fetched_at": "2026-12-16T06:08:22+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2603,7 +2604,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-16T03:30:02+05:30",
+      "fetched_at": "2026-12-16T06:08:32+05:30",
       "stale": false
     },
     "earnings": {
@@ -2702,32 +2703,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 473237100000.0,
-              "net_income": 75147660000.0,
+              "revenue": 474281020500.0,
+              "net_income": 75313429300.0,
               "age_days": 77
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 467442360000.0,
-              "net_income": 75331620000.0,
+              "revenue": 468473497800.0,
+              "net_income": 75497795100.0,
               "age_days": 169
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 463579200000.0,
-              "net_income": 84529620000.0,
+              "revenue": 464601816000.0,
+              "net_income": 84716085100.0,
               "age_days": 260
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 469006020000.0,
-              "net_income": 68709060000.0,
+              "revenue": 470040607100.0,
+              "net_income": 68860626300.0,
               "age_days": 350
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 91.98,
+          "fx_used": 92.1829,
           "latest_quarter": "2026-09-30",
           "age_days": 77,
           "stale": false
@@ -2768,7 +2769,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 91.98,
+      "usd_inr": 92.1829,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2777,7 +2778,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-16T03:30:04+05:30",
+      "fetched_at": "2026-12-16T06:08:33+05:30",
       "stale": false
     }
   }

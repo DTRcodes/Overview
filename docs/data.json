@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T16:41:11+05:30",
-  "generated_at_utc": "2026-12-17T11:11:11+00:00",
+  "generated_at": "2026-12-18T00:02:26+05:30",
+  "generated_at_utc": "2026-12-17T18:32:26+00:00",
   "failures": [
     {
       "source": "ipo_calendar",
@@ -26,35 +26,35 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-17T16:40:33+05:30",
+      "fetched_at": "2026-12-18T00:01:47+05:30",
       "stale": false
     },
     "nse_fii_dii": {
       "flows": {
         "fii": {
-          "buy": 15165.9599609375,
-          "sell": 13181.5498046875,
-          "net": 1984.41015625,
+          "buy": 14220.7998046875,
+          "sell": 12748.1396484375,
+          "net": 1472.66015625,
           "view": "BULLISH"
         },
         "dii": {
-          "buy": 16890.939453125,
-          "sell": 17317.30078125,
-          "net": -426.361328125,
-          "view": "BEARISH"
+          "buy": 15790.009765625,
+          "sell": 14439.51953125,
+          "net": 1350.490234375,
+          "view": "BULLISH"
         }
       },
       "fno": {
-        "fii_call_oi_chg": -101315.0,
-        "fii_put_oi_chg": 32946.0,
-        "fii_fut_amt": -1587.840087890625,
-        "fii_fut_oi_chg": -8872.0,
-        "fii_fut_oi": -95753.0,
+        "fii_call_oi_chg": 27834.0,
+        "fii_put_oi_chg": -13070.0,
+        "fii_fut_amt": -415.85009765625,
+        "fii_fut_oi_chg": -2440.0,
+        "fii_fut_oi": -98193.0,
         "fut_view": "BEARISH",
-        "call_view": "BEARISH",
-        "put_view": "BEARISH"
+        "call_view": "BULLISH",
+        "put_view": "BULLISH"
       },
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "window_days": 22,
       "months_advertised": [
         "2026-June",
@@ -68,141 +68,141 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-17T16:40:34+05:30",
+      "fetched_at": "2026-12-18T00:01:48+05:30",
       "stale": false,
       "series_days": 22
     },
     "fii_derivatives": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "participants": {
         "client": {
-          "index_fut_long": 177174.0,
-          "index_fut_short": 76491.0,
-          "index_fut_net": 100683.0,
-          "stock_fut_net": 3071710.0
+          "index_fut_long": 178968.0,
+          "index_fut_short": 73483.0,
+          "index_fut_net": 105485.0,
+          "stock_fut_net": 3078002.0
         },
         "dii": {
-          "index_fut_long": 43585.0,
-          "index_fut_short": 28943.0,
-          "index_fut_net": 14642.0,
-          "stock_fut_net": -4130923.0
+          "index_fut_long": 44934.0,
+          "index_fut_short": 28938.0,
+          "index_fut_net": 15996.0,
+          "stock_fut_net": -4136611.0
         },
         "fii": {
-          "index_fut_long": 44675.0,
-          "index_fut_short": 140428.0,
-          "index_fut_net": -95753.0,
-          "stock_fut_net": 721769.0
+          "index_fut_long": 44412.0,
+          "index_fut_short": 142605.0,
+          "index_fut_net": -98193.0,
+          "stock_fut_net": 712653.0
         },
         "pro": {
-          "index_fut_long": 29795.0,
-          "index_fut_short": 49367.0,
-          "index_fut_net": -19572.0,
-          "stock_fut_net": 337444.0
+          "index_fut_long": 26095.0,
+          "index_fut_short": 49383.0,
+          "index_fut_net": -23288.0,
+          "stock_fut_net": 345956.0
         }
       },
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-17T16:40:35+05:30",
+      "fetched_at": "2026-12-18T00:01:48+05:30",
       "stale": false
     },
     "nse_valuation": {
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "indices": {
         "Nifty 50": {
-          "close": 25666.7,
-          "change_pct": -0.9,
-          "pe": 20.91,
+          "close": 25660.25,
+          "change_pct": -0.03,
+          "pe": 20.9,
           "pb": 3.15,
           "div_yield": 1.33
         },
         "Nifty Next 50": {
-          "close": 72738.85,
-          "change_pct": -0.84,
-          "pe": 17.63,
-          "pb": 3.49,
+          "close": 72793.85,
+          "change_pct": 0.08,
+          "pe": 17.64,
+          "pb": 3.5,
           "div_yield": 1.35
         },
         "Nifty 500": {
-          "close": 24001.4,
-          "change_pct": -0.82,
-          "pe": 22.42,
-          "pb": 3.36,
+          "close": 24029.6,
+          "change_pct": 0.12,
+          "pe": 22.45,
+          "pb": 3.37,
           "div_yield": 1.19
         },
         "Nifty Auto": {
-          "close": 28539.8,
-          "change_pct": -1.27,
-          "pe": 31.16,
-          "pb": 4.46,
-          "div_yield": 1.02
+          "close": 28436.25,
+          "change_pct": -0.36,
+          "pe": 31.04,
+          "pb": 4.44,
+          "div_yield": 1.03
         },
         "Nifty Bank": {
-          "close": 63250.95,
-          "change_pct": -1.3,
-          "pe": 13.98,
-          "pb": 1.9,
-          "div_yield": 0.99
+          "close": 63579.75,
+          "change_pct": 0.52,
+          "pe": 14.05,
+          "pb": 1.91,
+          "div_yield": 0.98
         },
         "Nifty IT": {
-          "close": 32949.8,
-          "change_pct": -2.71,
-          "pe": 20.11,
-          "pb": 5.75,
-          "div_yield": 3.48
+          "close": 32258.3,
+          "change_pct": -2.1,
+          "pe": 19.69,
+          "pb": 5.63,
+          "div_yield": 3.56
         },
         "Nifty Smallcap 250": {
-          "close": 17937.05,
-          "change_pct": -0.56,
-          "pe": 32.38,
-          "pb": 3.46,
+          "close": 18045.75,
+          "change_pct": 0.61,
+          "pe": 32.58,
+          "pb": 3.48,
           "div_yield": 0.74
         },
         "Nifty Midcap 150": {
-          "close": 22660.15,
-          "change_pct": -0.73,
-          "pe": 28.13,
-          "pb": 3.97,
+          "close": 22724.0,
+          "change_pct": 0.28,
+          "pe": 28.21,
+          "pb": 3.99,
           "div_yield": 0.92
         }
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-17T16:40:36+05:30",
+      "fetched_at": "2026-12-18T00:01:49+05:30",
       "stale": false
     },
     "india_yields": {
       "yields": {
-        "1Y": 6.72,
-        "2Y": 6.58,
-        "3Y": 6.79,
-        "5Y": 7.1,
-        "7Y": 7.18,
-        "10Y": 7.19,
-        "30Y": 7.66
+        "1Y": 6.7,
+        "2Y": 6.64,
+        "3Y": 6.9,
+        "5Y": 7.12,
+        "7Y": 7.19,
+        "10Y": 7.22,
+        "30Y": 7.67
       },
       "unit": "percent",
       "via": "FBIL par yield (semi-annual)",
-      "as_of": "2026-12-16",
-      "spread_10y_2y": 0.61,
+      "as_of": "2026-12-17",
+      "spread_10y_2y": 0.58,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-17T16:40:38+05:30",
+      "fetched_at": "2026-12-18T00:01:51+05:30",
       "stale": false
     },
     "us_rates": {
       "rates": {
         "fed_target_upper": {
           "value": 4.25,
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         "fed_target_lower": {
           "value": 4.0,
-          "date": "2026-12-16"
+          "date": "2026-12-17"
         },
         "fed_effective": {
           "value": 4.14,
-          "date": "2026-12-15"
+          "date": "2026-12-16"
         },
         "us_2y": {
           "value": 4.67,
@@ -228,7 +228,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-17T16:40:41+05:30",
+      "fetched_at": "2026-12-18T00:01:53+05:30",
       "stale": false
     },
     "world_yields": {
@@ -247,16 +247,16 @@
             "date": "2026-12-15"
           },
           "Germany": {
-            "value": 2.9,
-            "date": "2026-12-16"
+            "value": 2.95,
+            "date": "2026-12-17"
           },
           "China": {
             "value": 1.2248,
             "date": "2026-12-17"
           },
           "India": {
-            "value": 7.1,
-            "date": "2026-12-16"
+            "value": 7.12,
+            "date": "2026-12-17"
           }
         },
         "10": {
@@ -273,16 +273,16 @@
             "date": "2026-12-15"
           },
           "Germany": {
-            "value": 3.17,
-            "date": "2026-12-16"
+            "value": 3.21,
+            "date": "2026-12-17"
           },
           "China": {
             "value": 1.4908,
             "date": "2026-12-17"
           },
           "India": {
-            "value": 7.19,
-            "date": "2026-12-16"
+            "value": 7.22,
+            "date": "2026-12-17"
           }
         }
       },
@@ -308,7 +308,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-17T16:40:52+05:30",
+      "fetched_at": "2026-12-18T00:02:06+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 739,
@@ -321,88 +321,77 @@
         "y10_de": 1500,
         "y5_cn": 331,
         "y10_cn": 331,
-        "y5_in": 327,
-        "y10_in": 327
+        "y5_in": 328,
+        "y10_in": 328
       }
     },
     "fx_spot": {
-      "usd_inr": 92.09,
+      "usd_inr": 92.283,
       "as_of": "2026-12-17",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 106.268,
+      "dxy": 106.164,
       "dxy_as_of": "2026-12-17",
-      "dxy_at": "2026-12-17 06:00:00-05:00",
-      "fetched_at": "2026-12-17T16:40:53+05:30",
+      "dxy_at": "2026-12-17 13:22:00-05:00",
+      "fetched_at": "2026-12-18T00:02:07+05:30",
       "stale": false
     },
     "nse_ipo": {
       "listing_today": [],
-      "awaiting": [],
-      "open_now": [
+      "awaiting": [
         {
-          "company": "Anjali Labtech Limited",
-          "symbol": "ANJALILAB",
-          "tv": "NSE:ANJALILAB",
-          "price": "Rs.512 to Rs.539",
-          "opens": "18-Dec-2026",
-          "closes": "22-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-28",
-          "expected_listing_dmy": "28-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
+          "company": "Alps Digital Devices Limited",
+          "symbol": "ADD",
+          "tv": "NSE:ADD",
+          "series": "SME",
+          "price_range": "Rs.112 to Rs.118",
+          "issue_price": "-",
+          "listing_date": "-",
+          "ipo_closed": "17-DEC-2026",
+          "days_since_close": 1,
+          "expected_listing": "2026-12-22",
+          "expected_listing_dmy": "22-Dec-2026",
+          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
+          "lists_today_expected": false,
+          "listing_label": "Lists Tuesday",
+          "days_to_listing": 4
         },
         {
-          "company": "NDR InvIT Trust",
-          "symbol": "NDRINVIT",
-          "tv": "NSE:NDRINVIT",
-          "price": "Rs.144 to Rs.145",
-          "opens": "18-Dec-2026",
-          "closes": "22-Dec-2026",
-          "series": "InvIT",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-28",
-          "expected_listing_dmy": "28-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
+          "company": "Dasra Healthcare Limited",
+          "symbol": "DASRA",
+          "tv": "NSE:DASRA",
+          "series": "SME",
+          "price_range": "Rs.184 to Rs.194",
+          "issue_price": "-",
+          "listing_date": "-",
+          "ipo_closed": "17-DEC-2026",
+          "days_since_close": 1,
+          "expected_listing": "2026-12-22",
+          "expected_listing_dmy": "22-Dec-2026",
+          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
+          "lists_today_expected": false,
+          "listing_label": "Lists Tuesday",
+          "days_to_listing": 4
         }
       ],
-      "current": [
-        {
-          "company": "Anjali Labtech Limited",
-          "symbol": "ANJALILAB",
-          "tv": "NSE:ANJALILAB",
-          "price": "Rs.512 to Rs.539",
-          "opens": "18-Dec-2026",
-          "closes": "22-Dec-2026",
-          "series": "Equity",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-28",
-          "expected_listing_dmy": "28-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        },
-        {
-          "company": "NDR InvIT Trust",
-          "symbol": "NDRINVIT",
-          "tv": "NSE:NDRINVIT",
-          "price": "Rs.144 to Rs.145",
-          "opens": "18-Dec-2026",
-          "closes": "22-Dec-2026",
-          "series": "InvIT",
-          "status": "Forthcoming",
-          "live": false,
-          "expected_listing": "2026-12-28",
-          "expected_listing_dmy": "28-Dec-2026",
-          "expected_basis": "T+3 trading days from issue close (SEBI)",
-          "listing_label": "Opens tomorrow"
-        }
-      ],
+      "open_now": [],
+      "current": [],
       "recent_past": [
+        {
+          "company": "Dasra Healthcare Limited",
+          "symbol": "DASRA",
+          "tv": "NSE:DASRA",
+          "price_range": "Rs.184 to Rs.194",
+          "issue_price": "-",
+          "listing_date": "-"
+        },
+        {
+          "company": "Alps Digital Devices Limited",
+          "symbol": "ADD",
+          "tv": "NSE:ADD",
+          "price_range": "Rs.112 to Rs.118",
+          "issue_price": "-",
+          "listing_date": "-"
+        },
         {
           "company": "Oravel Stays Limited",
           "symbol": "PRISMOYO",
@@ -492,19 +481,19 @@
           "listing_date": "14-DEC-2026"
         },
         {
-          "company": "Shreyas Fabtech Limited",
-          "symbol": "SFABTECH",
-          "tv": "NSE:SFABTECH",
-          "price_range": "Rs.66 to Rs.70",
-          "issue_price": "70",
-          "listing_date": "14-DEC-2026"
-        },
-        {
           "company": "Yogiraj Powertech Limited",
           "symbol": "YOGIRAJ",
           "tv": "NSE:YOGIRAJ",
           "price_range": "Rs.81",
           "issue_price": "81",
+          "listing_date": "14-DEC-2026"
+        },
+        {
+          "company": "Shreyas Fabtech Limited",
+          "symbol": "SFABTECH",
+          "tv": "NSE:SFABTECH",
+          "price_range": "Rs.66 to Rs.70",
+          "issue_price": "70",
           "listing_date": "14-DEC-2026"
         },
         {
@@ -636,19 +625,19 @@
           "listing_date": "09-NOV-2026"
         },
         {
-          "company": "HGS (India) Limited",
-          "symbol": "HGSINDIALT",
-          "tv": "NSE:HGSINDIALT",
-          "price_range": "Rs.114 to Rs.120",
-          "issue_price": "120",
-          "listing_date": "06-NOV-2026"
-        },
-        {
           "company": "Maxwell Engineering Solutions Limited",
           "symbol": "MAXENGS",
           "tv": "NSE:MAXENGS",
           "price_range": "Rs.150 to Rs.158",
           "issue_price": "158",
+          "listing_date": "06-NOV-2026"
+        },
+        {
+          "company": "HGS (India) Limited",
+          "symbol": "HGSINDIALT",
+          "tv": "NSE:HGSINDIALT",
+          "price_range": "Rs.114 to Rs.120",
+          "issue_price": "120",
           "listing_date": "06-NOV-2026"
         },
         {
@@ -706,49 +695,57 @@
           "price_range": "Rs.1065 to Rs.1119",
           "issue_price": "  1119",
           "listing_date": "28-OCT-2026"
-        },
-        {
-          "company": "Sahajanand Medical Technologies Limited",
-          "symbol": "SMT",
-          "tv": "NSE:SMT",
-          "price_range": "Rs.327 to Rs.344",
-          "issue_price": "   344",
-          "listing_date": "23-OCT-2026"
-        },
-        {
-          "company": "Tonbo Imaging India Limited",
-          "symbol": "TONBO",
-          "tv": "NSE:TONBO",
-          "price_range": "Rs.665 to Rs.700",
-          "issue_price": "   700",
-          "listing_date": "23-OCT-2026"
         }
       ],
-      "past_total": 1521,
+      "past_total": 1523,
       "tv_watchlist": [
-        "NSE:ANJALILAB",
-        "NSE:NDRINVIT"
+        "NSE:ADD",
+        "NSE:DASRA"
       ],
       "deduped_from_open": [],
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
-      "as_of": "2026-12-17",
+      "as_of": "2026-12-18",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-17T16:40:56+05:30",
+      "fetched_at": "2026-12-18T00:02:09+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
         "min_days": 20,
-        "furthest_open": "2026-12-18",
-        "furthest_open_dmy": "18-Dec-2026",
-        "furthest_company": "NDR InvIT Trust",
-        "days_ahead": 1,
-        "forthcoming": 2
+        "furthest_open": null,
+        "furthest_open_dmy": null,
+        "furthest_company": null,
+        "days_ahead": null,
+        "forthcoming": 0
       },
       "circular_confirmed": 0,
       "gmp_matched": 0
     },
     "ipo_circulars": {
       "circulars": [
+        {
+          "company": "Oravel Stays Limited",
+          "match": "oravelstays",
+          "board": "mainboard",
+          "circular_date": "December 17, 2026",
+          "circular": "https://nsearchives.nseindia.in/content/circulars/CML78047.zip",
+          "subject": "Listing of Equity Shares of Oravel Stays Limited (IPO)",
+          "confirmed_listing": "2026-12-18",
+          "symbol": "PRISMOYO",
+          "confirmed_listing_dmy": "18-Dec-2026",
+          "date_pending": false
+        },
+        {
+          "company": "Atomberg Technologies Limited",
+          "match": "atombergtechnologies",
+          "board": "mainboard",
+          "circular_date": "December 17, 2026",
+          "circular": "https://nsearchives.nseindia.in/content/circulars/CML78044.zip",
+          "subject": "Listing of Equity Shares of Atomberg Technologies Limited (IPO)",
+          "confirmed_listing": "2026-12-18",
+          "symbol": "ATOMBERG",
+          "confirmed_listing_dmy": "18-Dec-2026",
+          "date_pending": false
+        },
         {
           "board": "mainboard",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78020.zip",
@@ -871,15 +868,15 @@
         },
         {
           "board": "mainboard",
-          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77903.zip",
+          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77887.zip",
           "circular_date": "December 10, 2026",
-          "company": "Travelstack Tech Limited",
+          "company": "TMC Transformers (India) Limited",
           "confirmed_listing": "2026-12-11",
           "confirmed_listing_dmy": "11-Dec-2026",
           "date_pending": false,
-          "match": "travelstacktech",
-          "subject": "Listing of Equity Shares of Travelstack Tech Limited (IPO)",
-          "symbol": "TRAVELPLUS"
+          "match": "tmctransformers",
+          "subject": "Listing of Equity Shares of TMC Transformers (India) Limited (IPO)",
+          "symbol": "TMCINDIA"
         },
         {
           "board": "mainboard",
@@ -907,15 +904,15 @@
         },
         {
           "board": "mainboard",
-          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77887.zip",
+          "circular": "https://nsearchives.nseindia.in/content/circulars/CML77903.zip",
           "circular_date": "December 10, 2026",
-          "company": "TMC Transformers (India) Limited",
+          "company": "Travelstack Tech Limited",
           "confirmed_listing": "2026-12-11",
           "confirmed_listing_dmy": "11-Dec-2026",
           "date_pending": false,
-          "match": "tmctransformers",
-          "subject": "Listing of Equity Shares of TMC Transformers (India) Limited (IPO)",
-          "symbol": "TMCINDIA"
+          "match": "travelstacktech",
+          "subject": "Listing of Equity Shares of Travelstack Tech Limited (IPO)",
+          "symbol": "TRAVELPLUS"
         },
         {
           "board": "mainboard",
@@ -1203,58 +1200,36 @@
           "match": "tonboimaging",
           "subject": "Listing of Equity Shares of Tonbo Imaging India Limited (IPO)",
           "symbol": "TONBO"
-        },
-        {
-          "board": "mainboard",
-          "circular": "https://nsearchives.nseindia.com/content/circulars/CML77054.pdf",
-          "circular_date": "October 22, 2026",
-          "company": "Sahajanand Medical Technologies Limited",
-          "confirmed_listing": null,
-          "date_pending": true,
-          "match": "sahajanandmedicaltechnologies",
-          "subject": "Listing of Equity Shares of Sahajanand Medical Technologies Limited (IPO)",
-          "symbol": "SMT"
-        },
-        {
-          "board": "mainboard",
-          "circular": "https://nsearchives.nseindia.com/content/circulars/CML77020.pdf",
-          "circular_date": "October 21, 2026",
-          "company": "Fusion CX Limited",
-          "confirmed_listing": null,
-          "date_pending": true,
-          "match": "fusioncx",
-          "subject": "Listing of Equity Shares of Fusion CX Limited (IPO)",
-          "symbol": "FUSIONCX"
         }
       ],
-      "confirmed": 69,
-      "checked": 93,
-      "remembered": 156,
-      "as_of": "2026-12-17T16:40:56+05:30",
+      "confirmed": 71,
+      "checked": 95,
+      "remembered": 160,
+      "as_of": "2026-12-18T00:02:15+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-17T16:40:56+05:30",
+      "fetched_at": "2026-12-18T00:02:15+05:30",
       "stale": false
     },
     "ipo_listing_live": {
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "listed_today": [],
       "live": [],
       "no_quote_yet": [],
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-17T16:40:56+05:30",
+      "fetched_at": "2026-12-18T00:02:15+05:30",
       "stale": false
     },
     "ipo_gmp": {
       "current": [],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-17T16:40:58+05:30",
+      "as_of": "2026-12-18T00:02:15+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-17T16:40:58+05:30",
+      "fetched_at": "2026-12-18T00:02:15+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2206,13 +2181,13 @@
       "cohorts": [
         {
           "label": "last 3 months",
-          "count": 65,
-          "from": "2026-09-17",
+          "count": 58,
+          "from": "2026-09-18",
           "to": "2026-12-16",
           "median_listing_pct": 3.34,
           "median_intra_pop_pct": 4.01,
           "median_intra_close_pct": 0.3,
-          "positive_open_pct": 63.1
+          "positive_open_pct": 63.8
         },
         {
           "label": "last 6 months",
@@ -2247,7 +2222,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-17T16:41:08+05:30",
+      "fetched_at": "2026-12-18T00:02:25+05:30",
       "stale": false
     },
     "earnings": {
@@ -2258,32 +2233,32 @@
               "quarter": "2026-09-30",
               "revenue": 3306010000000.0,
               "net_income": 255480000000.0,
-              "age_days": 78
+              "age_days": 79
             },
             {
               "quarter": "2026-06-30",
               "revenue": 3094680000000.0,
               "net_income": 209460000000.0,
-              "age_days": 170
+              "age_days": 171
             },
             {
               "quarter": "2026-03-31",
               "revenue": 2940590000000.0,
               "net_income": 169710000000.0,
-              "age_days": 261
+              "age_days": 262
             },
             {
               "quarter": "2025-12-31",
               "revenue": 2649050000000.0,
               "net_income": 186450000000.0,
-              "age_days": 351
+              "age_days": 352
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 78,
+          "age_days": 79,
           "stale": false
         },
         "HDFCBANK.NS": {
@@ -2292,20 +2267,20 @@
               "quarter": "2025-06-30",
               "revenue": 853464600000.0,
               "net_income": 162579100000.0,
-              "age_days": 535
+              "age_days": 536
             },
             {
               "quarter": "2025-03-31",
               "revenue": 953058900000.0,
               "net_income": 153934600000.0,
-              "age_days": 626
+              "age_days": 627
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2025-06-30",
-          "age_days": 535,
+          "age_days": 536,
           "stale": true
         },
         "TCS.NS": {
@@ -2314,66 +2289,66 @@
               "quarter": "2026-09-30",
               "revenue": 731880000000.0,
               "net_income": 138840000000.0,
-              "age_days": 78
+              "age_days": 79
             },
             {
               "quarter": "2026-06-30",
               "revenue": 722750000000.0,
               "net_income": 133490000000.0,
-              "age_days": 170
+              "age_days": 171
             },
             {
               "quarter": "2026-03-31",
               "revenue": 706980000000.0,
               "net_income": 137180000000.0,
-              "age_days": 261
+              "age_days": 262
             },
             {
               "quarter": "2025-12-31",
               "revenue": 670870000000.0,
               "net_income": 106570000000.0,
-              "age_days": 351
+              "age_days": 352
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 78,
+          "age_days": 79,
           "stale": false
         },
         "INFY.NS": {
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 473803050000.0,
-              "net_income": 75237530000.0,
-              "age_days": 78
+              "revenue": 474796035000.0,
+              "net_income": 75395211000.0,
+              "age_days": 79
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 468001380000.0,
-              "net_income": 75421710000.0,
-              "age_days": 170
+              "revenue": 468982206000.0,
+              "net_income": 75579777000.0,
+              "age_days": 171
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 464133600000.0,
-              "net_income": 84630710000.0,
-              "age_days": 261
+              "revenue": 465106320000.0,
+              "net_income": 84808077000.0,
+              "age_days": 262
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 469566910000.0,
-              "net_income": 68791230000.0,
-              "age_days": 351
+              "revenue": 470551017000.0,
+              "net_income": 68935401000.0,
+              "age_days": 352
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.09,
+          "fx_used": 92.283,
           "latest_quarter": "2026-09-30",
-          "age_days": 78,
+          "age_days": 79,
           "stale": false
         },
         "ICICIBANK.NS": {
@@ -2382,46 +2357,46 @@
               "quarter": "2026-09-30",
               "revenue": 401531700000.0,
               "net_income": 163331800000.0,
-              "age_days": 78
+              "age_days": 79
             },
             {
               "quarter": "2026-06-30",
               "revenue": 383657400000.0,
               "net_income": 154400600000.0,
-              "age_days": 170
+              "age_days": 171
             },
             {
               "quarter": "2026-03-31",
               "revenue": 357423400000.0,
               "net_income": 147550600000.0,
-              "age_days": 261
+              "age_days": 262
             },
             {
               "quarter": "2025-12-31",
               "revenue": 352926000000.0,
               "net_income": 125379800000.0,
-              "age_days": 351
+              "age_days": 352
             }
           ],
           "currency": "INR",
           "converted_from": null,
           "fx_used": null,
           "latest_quarter": "2026-09-30",
-          "age_days": 78,
+          "age_days": 79,
           "stale": false
         }
       },
       "unit": "INR",
-      "usd_inr": 92.09,
+      "usd_inr": 92.283,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
-          "issue": "newest quarter 2025-06-30 is 535 days old"
+          "issue": "newest quarter 2025-06-30 is 536 days old"
         }
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-17T16:41:11+05:30",
+      "fetched_at": "2026-12-18T00:02:26+05:30",
       "stale": false
     }
   }

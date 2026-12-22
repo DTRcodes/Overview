@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T03:16:17+05:30",
-  "generated_at_utc": "2026-12-21T21:46:17+00:00",
+  "generated_at": "2026-12-22T14:54:14+05:30",
+  "generated_at_utc": "2026-12-22T09:24:14+00:00",
   "failures": [
     {
       "source": "ipo_gmp",
@@ -23,14 +23,14 @@
         "slr": 18.0
       },
       "fx_reference": {
-        "USD": 92.3532,
-        "GBP": 118.0163,
-        "EUR": 98.6689,
-        "JPY_100": 57.05
+        "USD": 92.6505,
+        "GBP": 118.1038,
+        "EUR": 98.9313,
+        "JPY_100": 57.33
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-22T03:15:28+05:30",
+      "fetched_at": "2026-12-22T14:53:40+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -72,7 +72,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-22T03:15:29+05:30",
+      "fetched_at": "2026-12-22T14:53:41+05:30",
       "stale": false,
       "series_days": 21
     },
@@ -107,7 +107,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-22T03:15:30+05:30",
+      "fetched_at": "2026-12-22T14:53:42+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -172,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-22T03:15:30+05:30",
+      "fetched_at": "2026-12-22T14:53:42+05:30",
       "stale": false
     },
     "india_yields": {
@@ -191,7 +191,7 @@
       "spread_10y_2y": 0.42,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-22T03:15:32+05:30",
+      "fetched_at": "2026-12-22T14:53:45+05:30",
       "stale": false
     },
     "us_rates": {
@@ -225,14 +225,14 @@
           "date": "2026-12-18"
         },
         "us_10y_2y_spread": {
-          "value": 0.17,
-          "date": "2026-12-18"
+          "value": 0.16,
+          "date": "2026-12-21"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-22T03:15:35+05:30",
+      "fetched_at": "2026-12-22T14:53:47+05:30",
       "stale": false
     },
     "world_yields": {
@@ -243,8 +243,8 @@
             "date": "2026-12-21"
           },
           "Japan": {
-            "value": 2.158,
-            "date": "2026-12-18"
+            "value": 2.149,
+            "date": "2026-12-21"
           },
           "UK": {
             "value": 4.6351,
@@ -269,8 +269,8 @@
             "date": "2026-12-21"
           },
           "Japan": {
-            "value": 2.733,
-            "date": "2026-12-18"
+            "value": 2.744,
+            "date": "2026-12-21"
           },
           "UK": {
             "value": 5.0,
@@ -312,7 +312,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-22T03:15:49+05:30",
+      "fetched_at": "2026-12-22T14:53:59+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 742,
@@ -330,34 +330,28 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 92.36,
-      "as_of": "2026-12-21",
+      "usd_inr": 92.77,
+      "as_of": "2026-12-22",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 106.189,
-      "dxy_as_of": "2026-12-21",
-      "dxy_at": "2026-12-21 16:35:00-05:00",
-      "fetched_at": "2026-12-22T03:15:50+05:30",
+      "dxy": 106.069,
+      "dxy_as_of": "2026-12-22",
+      "dxy_at": "2026-12-22 04:13:00-05:00",
+      "fetched_at": "2026-12-22T14:53:59+05:30",
       "stale": false
     },
     "nse_ipo": {
-      "listing_today": [],
-      "awaiting": [
+      "listing_today": [
         {
           "company": "Alps Digital Devices Limited",
           "symbol": "ADD",
           "tv": "NSE:ADD",
           "series": "SME",
           "price_range": "Rs.112 to Rs.118",
-          "issue_price": "-",
-          "listing_date": "-",
+          "issue_price": "118",
+          "listing_date": "22-DEC-2026",
           "ipo_closed": "17-DEC-2026",
-          "days_since_close": 5,
-          "expected_listing": "2026-12-22",
-          "expected_listing_dmy": "22-Dec-2026",
-          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
-          "lists_today_expected": true,
+          "traded_today": false,
           "listing_label": "Lists Today",
-          "days_to_listing": 0,
           "confirmed_listing": "2026-12-22",
           "confirmed_listing_dmy": "22-Dec-2026",
           "confirmed_by": "NSE circular December 21, 2026",
@@ -373,21 +367,18 @@
           "tv": "NSE:DASRA",
           "series": "SME",
           "price_range": "Rs.184 to Rs.194",
-          "issue_price": "-",
-          "listing_date": "-",
+          "issue_price": "194",
+          "listing_date": "22-DEC-2026",
           "ipo_closed": "17-DEC-2026",
-          "days_since_close": 5,
-          "expected_listing": "2026-12-22",
-          "expected_listing_dmy": "22-Dec-2026",
-          "expected_basis": "T+3 (SEBI rule; 83% exact over 151 past listings)",
-          "lists_today_expected": true,
+          "traded_today": false,
           "listing_label": "Lists Today",
-          "days_to_listing": 0,
           "gmp": null,
           "gmp_est_listing": null,
           "gmp_est_gain_pct": null,
           "gmp_direction": "flat"
-        },
+        }
+      ],
+      "awaiting": [
         {
           "company": "Harit Industries Limited",
           "symbol": "HARITIND",
@@ -410,8 +401,48 @@
           "gmp_direction": "flat"
         }
       ],
-      "open_now": [],
-      "current": [],
+      "open_now": [
+        {
+          "company": "Transline Technologies Limited",
+          "symbol": "TRANSLINE",
+          "tv": "NSE:TRANSLINE",
+          "price": "Rs.252 to Rs.265",
+          "opens": "28-Dec-2026",
+          "closes": "30-Dec-2026",
+          "series": "Equity",
+          "status": "Forthcoming",
+          "live": false,
+          "expected_listing": "2027-01-04",
+          "expected_listing_dmy": "04-Jan-2027",
+          "expected_basis": "T+3 trading days from issue close (SEBI)",
+          "listing_label": "Opens Monday",
+          "gmp": null,
+          "gmp_est_listing": null,
+          "gmp_est_gain_pct": null,
+          "gmp_direction": "flat"
+        }
+      ],
+      "current": [
+        {
+          "company": "Transline Technologies Limited",
+          "symbol": "TRANSLINE",
+          "tv": "NSE:TRANSLINE",
+          "price": "Rs.252 to Rs.265",
+          "opens": "28-Dec-2026",
+          "closes": "30-Dec-2026",
+          "series": "Equity",
+          "status": "Forthcoming",
+          "live": false,
+          "expected_listing": "2027-01-04",
+          "expected_listing_dmy": "04-Jan-2027",
+          "expected_basis": "T+3 trading days from issue close (SEBI)",
+          "listing_label": "Opens Monday",
+          "gmp": null,
+          "gmp_est_listing": null,
+          "gmp_est_gain_pct": null,
+          "gmp_direction": "flat"
+        }
+      ],
       "recent_past": [
         {
           "company": "Carlsberg India Limited",
@@ -454,14 +485,6 @@
           "listing_date": "-"
         },
         {
-          "company": "Sillverton Industries Limited",
-          "symbol": "SILLVERTON",
-          "tv": "NSE:SILLVERTON",
-          "price_range": "Rs.68 to Rs.72",
-          "issue_price": "-",
-          "listing_date": "-"
-        },
-        {
           "company": "Svatantra Microfin Limited",
           "symbol": "SVATANTRA",
           "tv": "NSE:SVATANTRA",
@@ -470,28 +493,28 @@
           "listing_date": "-"
         },
         {
+          "company": "Sillverton Industries Limited",
+          "symbol": "SILLVERTON",
+          "tv": "NSE:SILLVERTON",
+          "price_range": "Rs.68 to Rs.72",
+          "issue_price": "-",
+          "listing_date": "-"
+        },
+        {
           "company": "Alps Digital Devices Limited",
           "symbol": "ADD",
           "tv": "NSE:ADD",
           "price_range": "Rs.112 to Rs.118",
-          "issue_price": "-",
-          "listing_date": "-"
+          "issue_price": "118",
+          "listing_date": "22-DEC-2026"
         },
         {
           "company": "Dasra Healthcare Limited",
           "symbol": "DASRA",
           "tv": "NSE:DASRA",
           "price_range": "Rs.184 to Rs.194",
-          "issue_price": "-",
-          "listing_date": "-"
-        },
-        {
-          "company": "Oravel Stays Limited",
-          "symbol": "PRISMOYO",
-          "tv": "NSE:PRISMOYO",
-          "price_range": "Rs 12 to Rs.13",
-          "issue_price": "    13",
-          "listing_date": "18-DEC-2026"
+          "issue_price": "194",
+          "listing_date": "22-DEC-2026"
         },
         {
           "company": "Atomberg Technologies Limited",
@@ -499,6 +522,14 @@
           "tv": "NSE:ATOMBERG",
           "price_range": "Rs.120 to Rs.127",
           "issue_price": "   127",
+          "listing_date": "18-DEC-2026"
+        },
+        {
+          "company": "Oravel Stays Limited",
+          "symbol": "PRISMOYO",
+          "tv": "NSE:PRISMOYO",
+          "price_range": "Rs 12 to Rs.13",
+          "issue_price": "    13",
           "listing_date": "18-DEC-2026"
         },
         {
@@ -518,19 +549,19 @@
           "listing_date": "17-DEC-2026"
         },
         {
-          "company": "Veritas Finance Limited",
-          "symbol": "VERITASFIN",
-          "tv": "NSE:VERITASFIN",
-          "price_range": "Rs.333 to Rs.351",
-          "issue_price": "   351",
-          "listing_date": "16-DEC-2026"
-        },
-        {
           "company": "InCred Holdings Limited",
           "symbol": "INCRDFIN",
           "tv": "NSE:INCRDFIN",
           "price_range": "Rs.123 to Rs.130",
           "issue_price": "   130",
+          "listing_date": "16-DEC-2026"
+        },
+        {
+          "company": "Veritas Finance Limited",
+          "symbol": "VERITASFIN",
+          "tv": "NSE:VERITASFIN",
+          "price_range": "Rs.333 to Rs.351",
+          "issue_price": "   351",
           "listing_date": "16-DEC-2026"
         },
         {
@@ -550,19 +581,19 @@
           "listing_date": "16-DEC-2026"
         },
         {
-          "company": "Mehta Hitech Industries Limited",
-          "symbol": "MEHTAHITEC",
-          "tv": "NSE:MEHTAHITEC",
-          "price_range": "Rs.225 to Rs.240",
-          "issue_price": "   240",
-          "listing_date": "15-DEC-2026"
-        },
-        {
           "company": "Milestone Gears Limited",
           "symbol": "MILEGEARS",
           "tv": "NSE:MILEGEARS",
           "price_range": "Rs.211 to Rs.222",
           "issue_price": "   222",
+          "listing_date": "15-DEC-2026"
+        },
+        {
+          "company": "Mehta Hitech Industries Limited",
+          "symbol": "MEHTAHITEC",
+          "tv": "NSE:MEHTAHITEC",
+          "price_range": "Rs.225 to Rs.240",
+          "issue_price": "   240",
           "listing_date": "15-DEC-2026"
         },
         {
@@ -574,14 +605,6 @@
           "listing_date": "14-DEC-2026"
         },
         {
-          "company": "Shreyas Fabtech Limited",
-          "symbol": "SFABTECH",
-          "tv": "NSE:SFABTECH",
-          "price_range": "Rs.66 to Rs.70",
-          "issue_price": "70",
-          "listing_date": "14-DEC-2026"
-        },
-        {
           "company": "Yogiraj Powertech Limited",
           "symbol": "YOGIRAJ",
           "tv": "NSE:YOGIRAJ",
@@ -590,12 +613,12 @@
           "listing_date": "14-DEC-2026"
         },
         {
-          "company": "Integris Medtech Limited",
-          "symbol": "INTEGRIS",
-          "tv": "NSE:INTEGRIS",
-          "price_range": "Rs 450 to Rs.473",
-          "issue_price": "   473",
-          "listing_date": "11-DEC-2026"
+          "company": "Shreyas Fabtech Limited",
+          "symbol": "SFABTECH",
+          "tv": "NSE:SFABTECH",
+          "price_range": "Rs.66 to Rs.70",
+          "issue_price": "70",
+          "listing_date": "14-DEC-2026"
         },
         {
           "company": "TMC Transformers (India) Limited",
@@ -603,6 +626,14 @@
           "tv": "NSE:TMCINDIA",
           "price_range": "Rs. 611 to Rs. 642",
           "issue_price": "   642",
+          "listing_date": "11-DEC-2026"
+        },
+        {
+          "company": "Integris Medtech Limited",
+          "symbol": "INTEGRIS",
+          "tv": "NSE:INTEGRIS",
+          "price_range": "Rs 450 to Rs.473",
+          "issue_price": "   473",
           "listing_date": "11-DEC-2026"
         },
         {
@@ -718,19 +749,19 @@
           "listing_date": "09-NOV-2026"
         },
         {
-          "company": "HGS (India) Limited",
-          "symbol": "HGSINDIALT",
-          "tv": "NSE:HGSINDIALT",
-          "price_range": "Rs.114 to Rs.120",
-          "issue_price": "120",
-          "listing_date": "06-NOV-2026"
-        },
-        {
           "company": "Maxwell Engineering Solutions Limited",
           "symbol": "MAXENGS",
           "tv": "NSE:MAXENGS",
           "price_range": "Rs.150 to Rs.158",
           "issue_price": "158",
+          "listing_date": "06-NOV-2026"
+        },
+        {
+          "company": "HGS (India) Limited",
+          "symbol": "HGSINDIALT",
+          "tv": "NSE:HGSINDIALT",
+          "price_range": "Rs.114 to Rs.120",
+          "issue_price": "120",
           "listing_date": "06-NOV-2026"
         }
       ],
@@ -738,50 +769,51 @@
       "tv_watchlist": [
         "NSE:ADD",
         "NSE:DASRA",
-        "NSE:HARITIND"
+        "NSE:HARITIND",
+        "NSE:TRANSLINE"
       ],
       "deduped_from_open": [],
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-22",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-22T03:15:53+05:30",
+      "fetched_at": "2026-12-22T14:54:02+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
         "min_days": 20,
-        "furthest_open": null,
-        "furthest_open_dmy": null,
-        "furthest_company": null,
-        "days_ahead": null,
-        "forthcoming": 0
+        "furthest_open": "2026-12-28",
+        "furthest_open_dmy": "28-Dec-2026",
+        "furthest_company": "Transline Technologies Limited",
+        "days_ahead": 6,
+        "forthcoming": 1
       },
       "circular_confirmed": 1,
-      "gmp_matched": 3
+      "gmp_matched": 4
     },
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Alps Digital Devices Limited",
-          "match": "alpsdigitaldevices",
           "board": "SME",
-          "circular_date": "December 21, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78086.zip",
-          "subject": "Listing of Equity Shares of Alps Digital Devices Limited (SME IPO)",
+          "circular_date": "December 21, 2026",
+          "company": "Alps Digital Devices Limited",
           "confirmed_listing": "2026-12-22",
-          "symbol": "ADD",
           "confirmed_listing_dmy": "22-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "alpsdigitaldevices",
+          "subject": "Listing of Equity Shares of Alps Digital Devices Limited (SME IPO)",
+          "symbol": "ADD"
         },
         {
-          "company": "Dasra Healthcare Limited",
-          "match": "dasrahealthcare",
           "board": "SME",
-          "circular_date": "December 21, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78093.zip",
-          "subject": "Listing of Equity Shares of Dasra Healthcare Limited (SME IPO)",
+          "circular_date": "December 21, 2026",
+          "company": "Dasra Healthcare Limited",
           "confirmed_listing": null,
-          "symbol": "DASRA",
-          "date_pending": false
+          "date_pending": false,
+          "match": "dasrahealthcare",
+          "subject": "Listing of Equity Shares of Dasra Healthcare Limited (SME IPO)",
+          "symbol": "DASRA"
         },
         {
           "board": "mainboard",
@@ -1242,21 +1274,27 @@
       "confirmed": 72,
       "checked": 97,
       "remembered": 162,
-      "as_of": "2026-12-22T03:15:58+05:30",
+      "as_of": "2026-12-22T14:54:02+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-22T03:15:58+05:30",
+      "fetched_at": "2026-12-22T14:54:02+05:30",
       "stale": false
     },
     "ipo_listing_live": {
       "date": "2026-12-22",
-      "listed_today": [],
+      "listed_today": [
+        "ADD",
+        "DASRA"
+      ],
       "live": [],
-      "no_quote_yet": [],
+      "no_quote_yet": [
+        "ADD",
+        "DASRA"
+      ],
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-22T03:15:59+05:30",
+      "fetched_at": "2026-12-22T14:54:04+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -2501,7 +2539,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-22T03:16:15+05:30",
+      "fetched_at": "2026-12-22T14:54:13+05:30",
       "stale": false
     },
     "earnings": {
@@ -2600,32 +2638,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 475192200000.0,
-              "net_income": 75458120000.0,
+              "revenue": 477301650000.0,
+              "net_income": 75793090000.0,
               "age_days": 83
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 469373520000.0,
-              "net_income": 75642840000.0,
+              "revenue": 471457140000.0,
+              "net_income": 75978630000.0,
               "age_days": 175
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 465494400000.0,
-              "net_income": 84878840000.0,
+              "revenue": 467560800000.0,
+              "net_income": 85255630000.0,
               "age_days": 266
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 470943640000.0,
-              "net_income": 68992920000.0,
+              "revenue": 473034230000.0,
+              "net_income": 69299190000.0,
               "age_days": 356
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.36,
+          "fx_used": 92.77,
           "latest_quarter": "2026-09-30",
           "age_days": 83,
           "stale": false
@@ -2666,7 +2704,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 92.36,
+      "usd_inr": 92.77,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2675,7 +2713,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-22T03:16:17+05:30",
+      "fetched_at": "2026-12-22T14:54:14+05:30",
       "stale": false
     }
   }

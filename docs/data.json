@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T01:07:24+05:30",
-  "generated_at_utc": "2026-12-24T19:37:24+00:00",
+  "generated_at": "2026-12-25T14:52:03+05:30",
+  "generated_at_utc": "2026-12-25T09:22:03+00:00",
   "failures": [
     {
       "source": "ipo_gmp",
@@ -30,7 +30,7 @@
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-25T01:06:47+05:30",
+      "fetched_at": "2026-12-25T14:51:35+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -72,7 +72,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-25T01:06:49+05:30",
+      "fetched_at": "2026-12-25T14:51:37+05:30",
       "stale": false,
       "series_days": 23
     },
@@ -107,7 +107,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-25T01:06:49+05:30",
+      "fetched_at": "2026-12-25T14:51:37+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -172,7 +172,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-25T01:06:50+05:30",
+      "fetched_at": "2026-12-25T14:51:38+05:30",
       "stale": false
     },
     "india_yields": {
@@ -191,7 +191,7 @@
       "spread_10y_2y": 0.45,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-25T01:06:52+05:30",
+      "fetched_at": "2026-12-25T14:51:40+05:30",
       "stale": false
     },
     "us_rates": {
@@ -225,26 +225,26 @@
           "date": "2026-12-22"
         },
         "us_10y_2y_spread": {
-          "value": 0.17,
-          "date": "2026-12-23"
+          "value": 0.19,
+          "date": "2026-12-24"
         }
       },
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-25T01:06:55+05:30",
+      "fetched_at": "2026-12-25T14:51:41+05:30",
       "stale": false
     },
     "world_yields": {
       "latest": {
         "5": {
           "US": {
-            "value": 4.87,
-            "date": "2026-12-23"
+            "value": 4.86,
+            "date": "2026-12-24"
           },
           "Japan": {
-            "value": 2.164,
-            "date": "2026-12-23"
+            "value": 2.169,
+            "date": "2026-12-24"
           },
           "UK": {
             "value": 4.6351,
@@ -265,12 +265,12 @@
         },
         "10": {
           "US": {
-            "value": 5.03,
-            "date": "2026-12-23"
+            "value": 5.04,
+            "date": "2026-12-24"
           },
           "Japan": {
             "value": 2.774,
-            "date": "2026-12-23"
+            "date": "2026-12-24"
           },
           "UK": {
             "value": 5.0,
@@ -312,11 +312,11 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-25T01:07:06+05:30",
+      "fetched_at": "2026-12-25T14:51:50+05:30",
       "stale": false,
       "series_points": {
-        "y5_us": 744,
-        "y10_us": 744,
+        "y5_us": 745,
+        "y10_us": 745,
         "y5_jp": 1500,
         "y10_jp": 1500,
         "y5_uk": 1500,
@@ -330,13 +330,13 @@
       }
     },
     "fx_spot": {
-      "usd_inr": 92.827,
-      "as_of": "2026-12-24",
+      "usd_inr": 92.93,
+      "as_of": "2026-12-25",
       "source": "yahoo finance (INR=X spot)",
       "dxy": 106.064,
       "dxy_as_of": "2026-12-24",
       "dxy_at": "2026-12-24 12:59:00-05:00",
-      "fetched_at": "2026-12-25T01:07:07+05:30",
+      "fetched_at": "2026-12-25T14:51:51+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -830,7 +830,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-25",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-25T01:07:09+05:30",
+      "fetched_at": "2026-12-25T14:51:52+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -847,16 +847,16 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Anjali LabTech Limited",
-          "match": "anjalilabtech",
           "board": "mainboard",
-          "circular_date": "December 24, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78221.zip",
-          "subject": "Listing of Equity Shares of Anjali LabTech Limited (IPO)",
+          "circular_date": "December 24, 2026",
+          "company": "Anjali LabTech Limited",
           "confirmed_listing": "2026-12-28",
-          "symbol": "ANJALILAB",
           "confirmed_listing_dmy": "28-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "anjalilabtech",
+          "subject": "Listing of Equity Shares of Anjali LabTech Limited (IPO)",
+          "symbol": "ANJALILAB"
         },
         {
           "board": "mainboard",
@@ -1328,10 +1328,10 @@
       "confirmed": 79,
       "checked": 105,
       "remembered": 177,
-      "as_of": "2026-12-25T01:07:13+05:30",
+      "as_of": "2026-12-25T14:51:53+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-25T01:07:13+05:30",
+      "fetched_at": "2026-12-25T14:51:53+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1342,7 +1342,7 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-25T01:07:13+05:30",
+      "fetched_at": "2026-12-25T14:51:53+05:30",
       "stale": false
     },
     "ipo_gmp": {
@@ -2587,7 +2587,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-25T01:07:23+05:30",
+      "fetched_at": "2026-12-25T14:52:01+05:30",
       "stale": false
     },
     "earnings": {
@@ -2686,32 +2686,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 477594915000.0,
-              "net_income": 75839659000.0,
+              "revenue": 478124850000.00006,
+              "net_income": 75923810000.0,
               "age_days": 86
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 471746814000.0,
-              "net_income": 76025313000.0,
+              "revenue": 472270260000.00006,
+              "net_income": 76109670000.0,
               "age_days": 178
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 467848080000.0,
-              "net_income": 85308013000.0,
+              "revenue": 468367200000.00006,
+              "net_income": 85402670000.0,
               "age_days": 269
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 473324873000.0,
-              "net_income": 69341769000.0,
+              "revenue": 473850070000.00006,
+              "net_income": 69418710000.0,
               "age_days": 359
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 92.827,
+          "fx_used": 92.93,
           "latest_quarter": "2026-09-30",
           "age_days": 86,
           "stale": false
@@ -2752,7 +2752,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 92.827,
+      "usd_inr": 92.93,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2761,7 +2761,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-25T01:07:24+05:30",
+      "fetched_at": "2026-12-25T14:52:03+05:30",
       "stale": false
     }
   }

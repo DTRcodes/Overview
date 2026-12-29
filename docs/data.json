@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T04:57:39+05:30",
-  "generated_at_utc": "2026-12-28T23:27:39+00:00",
+  "generated_at": "2026-12-29T15:24:08+05:30",
+  "generated_at_utc": "2026-12-29T09:54:08+00:00",
   "failures": [
     {
       "source": "ipo_calendar",
@@ -19,14 +19,14 @@
         "slr": 18.0
       },
       "fx_reference": {
-        "USD": 93.3745,
-        "GBP": 119.303,
-        "EUR": 99.8703,
-        "JPY_100": 57.46
+        "USD": 93.6424,
+        "GBP": 119.6325,
+        "EUR": 99.8837,
+        "JPY_100": 57.53
       },
       "unit": "percent",
       "source": "rbi.org.in",
-      "fetched_at": "2026-12-29T04:57:04+05:30",
+      "fetched_at": "2026-12-29T15:23:31+05:30",
       "stale": false
     },
     "nse_fii_dii": {
@@ -67,7 +67,7 @@
       "unit": "INR crore",
       "via": "sensibull (rolling window)",
       "source": "oxide.sensibull.com/v1/compute/cache/fii_dii_daily",
-      "fetched_at": "2026-12-29T04:57:04+05:30",
+      "fetched_at": "2026-12-29T15:23:32+05:30",
       "stale": false,
       "series_days": 21
     },
@@ -102,7 +102,7 @@
       "unit": "contracts of open interest",
       "caveat": "Open interest in equity derivatives - NOT the cash INR-crore flow shown on the FII/DII tile.",
       "source": "nsearchives.nseindia.com/content/nsccl",
-      "fetched_at": "2026-12-29T04:57:05+05:30",
+      "fetched_at": "2026-12-29T15:23:33+05:30",
       "stale": false
     },
     "nse_valuation": {
@@ -167,7 +167,7 @@
       },
       "note": "NSE switched Nifty P/E from standalone to consolidated earnings on 31-Mar-2021; the series has a level break there.",
       "source": "nsearchives.nseindia.com",
-      "fetched_at": "2026-12-29T04:57:06+05:30",
+      "fetched_at": "2026-12-29T15:23:33+05:30",
       "stale": false
     },
     "india_yields": {
@@ -186,7 +186,7 @@
       "spread_10y_2y": 0.48,
       "tenors_available": 200,
       "source": "fbil.org.in/wasdm/gsec",
-      "fetched_at": "2026-12-29T04:57:08+05:30",
+      "fetched_at": "2026-12-29T15:23:36+05:30",
       "stale": false
     },
     "us_rates": {
@@ -227,7 +227,7 @@
       "unit": "percent",
       "via": "fred",
       "source": "fred.stlouisfed.org",
-      "fetched_at": "2026-12-29T04:57:11+05:30",
+      "fetched_at": "2026-12-29T15:23:37+05:30",
       "stale": false
     },
     "world_yields": {
@@ -250,8 +250,8 @@
             "date": "2026-12-28"
           },
           "China": {
-            "value": 1.2648,
-            "date": "2026-12-28"
+            "value": 1.2598,
+            "date": "2026-12-29"
           },
           "India": {
             "value": 7.16,
@@ -276,8 +276,8 @@
             "date": "2026-12-28"
           },
           "China": {
-            "value": 1.5456,
-            "date": "2026-12-28"
+            "value": 1.5313,
+            "date": "2026-12-29"
           },
           "India": {
             "value": 7.26,
@@ -307,7 +307,7 @@
       "monthly": [],
       "note": "All six from daily national sources: US Treasury, Bundesbank, Bank of England, Japan MOF, ChinaBond and FBIL. India is FBIL's semi-annual par yield, the convention its 10Y is quoted in.",
       "source": "treasury.gov, mof.go.jp, bankofengland.co.uk, bundesbank.de, fred.stlouisfed.org",
-      "fetched_at": "2026-12-29T04:57:22+05:30",
+      "fetched_at": "2026-12-29T15:23:50+05:30",
       "stale": false,
       "series_points": {
         "y5_us": 746,
@@ -318,20 +318,20 @@
         "y10_uk": 1500,
         "y5_de": 1500,
         "y10_de": 1500,
-        "y5_cn": 338,
-        "y10_cn": 338,
+        "y5_cn": 339,
+        "y10_cn": 339,
         "y5_in": 334,
         "y10_in": 334
       }
     },
     "fx_spot": {
-      "usd_inr": 93.48,
-      "as_of": "2026-12-28",
+      "usd_inr": 93.5675,
+      "as_of": "2026-12-29",
       "source": "yahoo finance (INR=X spot)",
-      "dxy": 106.422,
-      "dxy_as_of": "2026-12-28",
-      "dxy_at": "2026-12-28 18:04:00-05:00",
-      "fetched_at": "2026-12-29T04:57:23+05:30",
+      "dxy": 106.376,
+      "dxy_as_of": "2026-12-29",
+      "dxy_at": "2026-12-29 04:43:00-05:00",
+      "fetched_at": "2026-12-29T15:23:52+05:30",
       "stale": false
     },
     "nse_ipo": {
@@ -686,7 +686,7 @@
       "tv_note": "NSE assigns the symbol at issue open, so these resolve on TradingView before the stock lists.",
       "as_of": "2026-12-29",
       "source": "nseindia.com/api",
-      "fetched_at": "2026-12-29T04:57:25+05:30",
+      "fetched_at": "2026-12-29T15:23:54+05:30",
       "stale": false,
       "calendar_added": 0,
       "horizon": {
@@ -703,16 +703,16 @@
     "ipo_circulars": {
       "circulars": [
         {
-          "company": "Eco Fuel Systems (India) Limited",
-          "match": "ecofuelsystems",
           "board": "SME",
-          "circular_date": "December 28, 2026",
           "circular": "https://nsearchives.nseindia.in/content/circulars/CML78236.zip",
-          "subject": "Listing of Equity Shares of Eco Fuel Systems (India) Limited (SME IPO)",
+          "circular_date": "December 28, 2026",
+          "company": "Eco Fuel Systems (India) Limited",
           "confirmed_listing": "2026-12-29",
-          "symbol": "ECOFUEL",
           "confirmed_listing_dmy": "29-Dec-2026",
-          "date_pending": false
+          "date_pending": false,
+          "match": "ecofuelsystems",
+          "subject": "Listing of Equity Shares of Eco Fuel Systems (India) Limited (SME IPO)",
+          "symbol": "ECOFUEL"
         },
         {
           "board": "mainboard",
@@ -1184,10 +1184,10 @@
       "confirmed": 80,
       "checked": 106,
       "remembered": 178,
-      "as_of": "2026-12-29T04:57:27+05:30",
+      "as_of": "2026-12-29T15:23:55+05:30",
       "note": "NSE's own listing circular - the earliest authoritative listing date. Supersedes the T+3 estimate.",
       "source": "nseindia.com/api/circulars",
-      "fetched_at": "2026-12-29T04:57:27+05:30",
+      "fetched_at": "2026-12-29T15:23:55+05:30",
       "stale": false
     },
     "ipo_listing_live": {
@@ -1202,198 +1202,17 @@
       "excluded_migrations": [],
       "note": "Provisional. Yahoo intraday, because NSE's quote API is bot-walled; the bhavcopy overwrites these after close.",
       "source": "yfinance",
-      "fetched_at": "2026-12-29T04:57:27+05:30",
+      "fetched_at": "2026-12-29T15:23:55+05:30",
       "stale": false
     },
     "ipo_gmp": {
-      "current": [
-        {
-          "company": "Transline Technologies",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 28.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Open",
-          "status": "17 Dec 2026",
-          "match": "translinetechnologies"
-        },
-        {
-          "company": "Oswal Cables",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 28.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Open",
-          "status": "—",
-          "match": "oswalcables"
-        },
-        {
-          "company": "Conceptia Technologies",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 28.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Open",
-          "status": "—",
-          "match": "conceptiatechnologies"
-        },
-        {
-          "company": "Shriram Food Industry",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 28.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Open",
-          "status": "—",
-          "match": "shriramfoodindustry"
-        },
-        {
-          "company": "Maharaja Polyfab",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 22.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Closed",
-          "status": "—",
-          "match": "maharajapolyfab"
-        },
-        {
-          "company": "Sagar Defence Engineering",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 22.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Closed",
-          "status": "17 Dec 2026",
-          "match": "sagardefenceengineering"
-        },
-        {
-          "company": "Supreet Chemicals",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 22.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Closed",
-          "status": "17 Dec 2026",
-          "match": "supreetchemicals"
-        },
-        {
-          "company": "Krishna Buildspace",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 22.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Closed",
-          "status": "17 Dec 2026",
-          "match": "krishnabuildspace"
-        },
-        {
-          "company": "NDR InvIT Trust",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": 18.0,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Closed",
-          "status": "17 Dec 2026",
-          "match": "ndrinvittrust"
-        },
-        {
-          "company": "UE Press Tools",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "uepresstools"
-        },
-        {
-          "company": "Aragen Life Sciences",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "aragenlifesciences"
-        },
-        {
-          "company": "Hindustan Coca Cola",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "hindustancocacola"
-        },
-        {
-          "company": "Battery Smart",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "batterysmart"
-        },
-        {
-          "company": "Altius Telecom Infrastructure Trust InvIT",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "altiustelecominfrastructuretrustinvit"
-        },
-        {
-          "company": "Utazzo Services",
-          "board": "mainboard",
-          "gmp": null,
-          "price_band_upper": null,
-          "est_listing": null,
-          "est_gain_pct": null,
-          "direction": "flat",
-          "window": "Upcoming",
-          "status": "—",
-          "match": "utazzoservices"
-        }
-      ],
+      "current": [],
       "history": [],
       "track_record": null,
-      "as_of": "2026-12-29T04:57:28+05:30",
+      "as_of": "2026-12-29T15:23:55+05:30",
       "caveat": "Grey market premium is unofficial and unregulated. It is an indication of sentiment, not a price you can trade or a forecast anyone stands behind.",
       "source": "ipowatch.in",
-      "fetched_at": "2026-12-29T04:57:28+05:30",
+      "fetched_at": "2026-12-29T15:23:55+05:30",
       "stale": false
     },
     "ipo_calendar": {
@@ -2386,7 +2205,7 @@
       },
       "note": "Gain measured against the issue price. Open = the listing pop; close = holding the first day out.",
       "source": "nseindia.com/api + sec_bhavdata_full",
-      "fetched_at": "2026-12-29T04:57:37+05:30",
+      "fetched_at": "2026-12-29T15:24:06+05:30",
       "stale": false
     },
     "earnings": {
@@ -2485,32 +2304,32 @@
           "quarters": [
             {
               "quarter": "2026-09-30",
-              "revenue": 480954600000.0,
-              "net_income": 76373160000.0,
+              "revenue": 481366200000.0,
+              "net_income": 76438520000.0,
               "age_days": 90
             },
             {
               "quarter": "2026-06-30",
-              "revenue": 475065360000.0,
-              "net_income": 76560120000.0,
+              "revenue": 475471920000.0,
+              "net_income": 76625640000.0,
               "age_days": 182
             },
             {
               "quarter": "2026-03-31",
-              "revenue": 471139200000.0,
-              "net_income": 85908120000.0,
+              "revenue": 471542400000.0,
+              "net_income": 85981640000.0,
               "age_days": 273
             },
             {
               "quarter": "2025-12-31",
-              "revenue": 476654520000.0,
-              "net_income": 69829560000.0,
+              "revenue": 477062440000.0,
+              "net_income": 69889320000.0,
               "age_days": 363
             }
           ],
           "currency": "USD",
           "converted_from": "USD",
-          "fx_used": 93.48,
+          "fx_used": 93.56,
           "latest_quarter": "2026-09-30",
           "age_days": 90,
           "stale": false
@@ -2551,7 +2370,7 @@
         }
       },
       "unit": "INR",
-      "usd_inr": 93.48,
+      "usd_inr": 93.56,
       "problems": [
         {
           "ticker": "HDFCBANK.NS",
@@ -2560,7 +2379,7 @@
       ],
       "caveat": "Yahoo is the only source still current for Indian quarterlies - NSE's results API and screener.in both stop at Dec-2024 - but its coverage lapses per company, so each row carries the age of the quarter it quotes.",
       "source": "yahoo finance",
-      "fetched_at": "2026-12-29T04:57:39+05:30",
+      "fetched_at": "2026-12-29T15:24:08+05:30",
       "stale": false
     }
   }
